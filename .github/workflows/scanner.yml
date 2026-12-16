@@ -1,8 +1,8 @@
-name: BingX Pionex Scanner
+name: Bot Spot 1H y 4H (Cada 30m)
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '2,32 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,19 +23,17 @@ jobs:
       - name: Instalar librerias
         run: pip install -r requirements.txt
 
-      - name: Ejecutar Escaner BINGX y PIONEX
+      - name: Ejecutar Escaner Spot 1H y 4H
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python bot.py todos
 
-      - name: Guardar memoria anti-spam
+      - name: Guardar memoria y estadisticas
         run: |
           git config user.name "Bot Scanner"
           git config user.email "actions@github.com"
-          git add historial_alertas.json || true
-          git commit -m "Actualizar historial" || exit 0
+          git add historial_alertas.json estadisticas_diarias.json || true
+          git commit -m "Actualizar historial y estadisticas" || exit 0
           git pull --rebase
           git push
-
-          
