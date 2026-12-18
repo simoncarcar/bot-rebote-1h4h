@@ -16,7 +16,7 @@
       "sl": 996.3294298491276,
       "estado": "EN_CURSO",
       "max_pct": 0.3430735823426211,
-      "actual_pct": -0.47098251911197486
+      "actual_pct": -0.24689399422922562
     },
     {
       "id": "okx_1H_USDG/USDT_COMPRA_1797563080",
@@ -48,7 +48,7 @@
       "sl": 0.14663640363671446,
       "estado": "EN_CURSO",
       "max_pct": 0.458415193189264,
-      "actual_pct": -0.8513425016371942
+      "actual_pct": -1.1787819253438088
     },
     {
       "id": "okx_4H_ALLO/USDT_COMPRA_1797566726",
@@ -64,7 +64,7 @@
       "sl": 0.14549137228735762,
       "estado": "EN_CURSO",
       "max_pct": 0.9619134277915047,
-      "actual_pct": 0.4159625633692978
+      "actual_pct": -0.1494865462108462
     },
     {
       "id": "okx_4H_DEGEN/USDT_REBOTE_1797566730",
@@ -95,8 +95,8 @@
       "tp": 335.2990519768537,
       "sl": 327.25256881388776,
       "estado": "EN_CURSO",
-      "max_pct": 0.20891997456626327,
-      "actual_pct": 0.20589214884791437
+      "max_pct": 0.21194780028462942,
+      "actual_pct": 0.2028643231295655
     },
     {
       "id": "bingx_1H_HEI/USDT_REBOTE_1797570205",
@@ -112,7 +112,7 @@
       "sl": 0.019879981872224145,
       "estado": "EN_CURSO",
       "max_pct": 5.022831050228311,
-      "actual_pct": -0.9132420091324147
+      "actual_pct": -1.826484018264845
     },
     {
       "id": "okx_4H_SLX/USDT_REBOTE_1797570335",
@@ -127,8 +127,40 @@
       "tp": 0.022345268687710036,
       "sl": 0.020576838787373975,
       "estado": "EN_CURSO",
-      "max_pct": 0.9887005649717602,
-      "actual_pct": 0.14124293785311792
+      "max_pct": 1.553672316384183,
+      "actual_pct": 0.7062146892655408
+    },
+    {
+      "id": "okx_1H_USDG/USDT_COMPRA_1797575687",
+      "fecha": "2026-12-18",
+      "hora": "03:34",
+      "exchange": "okx",
+      "symbol": "USDG/USDT",
+      "par": "USDG/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.0013,
+      "tp": 1.0016066595387927,
+      "sl": 1.0011466702306038,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": 0.0
+    },
+    {
+      "id": "okx_1H_SONIC/USDT_COMPRA_1797575706",
+      "fecha": "2026-12-18",
+      "hora": "03:35",
+      "exchange": "okx",
+      "symbol": "SONIC/USDT",
+      "par": "SONIC/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.01813,
+      "tp": 0.018878372135528794,
+      "sl": 0.017755813932235603,
+      "estado": "EN_CURSO",
+      "max_pct": 1.0479867622724721,
+      "actual_pct": 1.0479867622724721
     }
   ]
 }
