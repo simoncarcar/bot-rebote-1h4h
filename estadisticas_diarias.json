@@ -16,7 +16,7 @@
       "sl": 996.3294298491276,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.14575669538834019
+      "actual_pct": -0.7277919347961804
     },
     {
       "id": "okx_1H_USDG/USDT_COMPRA_1797563080",
@@ -48,7 +48,7 @@
       "sl": 0.14663640363671446,
       "estado": "EN_CURSO",
       "max_pct": 0.458415193189264,
-      "actual_pct": 0.0
+      "actual_pct": -0.5893909626719135
     },
     {
       "id": "okx_4H_ALLO/USDT_COMPRA_1797566726",
@@ -64,7 +64,7 @@
       "sl": 0.14549137228735762,
       "estado": "EN_CURSO",
       "max_pct": 0.9619134277915047,
-      "actual_pct": -0.04549590536850821
+      "actual_pct": -0.26647601715845165
     },
     {
       "id": "okx_4H_DEGEN/USDT_REBOTE_1797566730",
@@ -96,7 +96,39 @@
       "sl": 327.25256881388776,
       "estado": "EN_CURSO",
       "max_pct": 0.10900172586066359,
-      "actual_pct": -0.0211947800284595
+      "actual_pct": 0.003027825718348898
+    },
+    {
+      "id": "bingx_1H_HEI/USDT_REBOTE_1797570205",
+      "fecha": "2026-12-18",
+      "hora": "02:03",
+      "exchange": "bingx",
+      "symbol": "HEI/USDT",
+      "par": "HEI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0219,
+      "tp": 0.025266696879626422,
+      "sl": 0.019879981872224145,
+      "estado": "EN_CURSO",
+      "max_pct": 5.022831050228311,
+      "actual_pct": 0.0
+    },
+    {
+      "id": "okx_4H_SLX/USDT_REBOTE_1797570335",
+      "fecha": "2026-12-18",
+      "hora": "02:05",
+      "exchange": "okx",
+      "symbol": "SLX/USDT",
+      "par": "SLX/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.02124,
+      "tp": 0.022345268687710036,
+      "sl": 0.020576838787373975,
+      "estado": "EN_CURSO",
+      "max_pct": 0.9887005649717602,
+      "actual_pct": 0.8003766478342752
     }
   ]
 }
