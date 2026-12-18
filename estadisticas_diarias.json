@@ -1,5 +1,38 @@
 {
   "fecha_activa": "2026-12-18",
   "ultimo_reporte": "2026-12-17",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_ULTIMA/USDT_COMPRA_1797562980",
+      "fecha": "2026-12-18",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "ULTIMA/USDT",
+      "par": "ULTIMA/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1008.53,
+      "tp": 1032.9311403017448,
+      "sl": 996.3294298491276,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": 0.0
+    },
+    {
+      "id": "okx_1H_USDG/USDT_COMPRA_1797563080",
+      "fecha": "2026-12-18",
+      "hora": "00:04",
+      "exchange": "okx",
+      "symbol": "USDG/USDT",
+      "par": "USDG/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.0013,
+      "tp": 1.0016083176032988,
+      "sl": 1.0011458411983507,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": 0.0
+    }
+  ]
 }
