@@ -16,7 +16,7 @@
       "sl": 996.3294298491276,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.0019830842909959855
+      "actual_pct": -0.08824725094940025
     },
     {
       "id": "okx_1H_USDG/USDT_COMPRA_1797563080",
@@ -32,7 +32,55 @@
       "sl": 1.0011458411983507,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.009987016878057423
+      "actual_pct": 0.0
+    },
+    {
+      "id": "okx_4H_JTO/USDT_REBOTE_1797566717",
+      "fecha": "2026-12-18",
+      "hora": "01:05",
+      "exchange": "okx",
+      "symbol": "JTO/USDT",
+      "par": "JTO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.1527,
+      "tp": 0.16280599393880923,
+      "sl": 0.14663640363671446,
+      "estado": "EN_CURSO",
+      "max_pct": 0.458415193189264,
+      "actual_pct": -0.06548788474131564
+    },
+    {
+      "id": "okx_4H_ALLO/USDT_COMPRA_1797566726",
+      "fecha": "2026-12-18",
+      "hora": "01:05",
+      "exchange": "okx",
+      "symbol": "ALLO/USDT",
+      "par": "ALLO/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.15386,
+      "tp": 0.17059725542528476,
+      "sl": 0.14549137228735762,
+      "estado": "EN_CURSO",
+      "max_pct": 0.9619134277915047,
+      "actual_pct": 0.35746782789548615
+    },
+    {
+      "id": "okx_4H_DEGEN/USDT_REBOTE_1797566730",
+      "fecha": "2026-12-18",
+      "hora": "01:05",
+      "exchange": "okx",
+      "symbol": "DEGEN/USDT",
+      "par": "DEGEN/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.0004931,
+      "tp": 0.0005307380076019513,
+      "sl": 0.00047051719543882923,
+      "estado": "ACIERTO",
+      "max_pct": 7.665787872642454,
+      "actual_pct": 7.632936037710665
     }
   ]
 }
