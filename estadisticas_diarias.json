@@ -1,5 +1,70 @@
 {
   "fecha_activa": "2026-12-19",
   "ultimo_reporte": "2026-12-18",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_USD1/USDT_REBOTE_1797649392",
+      "fecha": "2026-12-19",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "USD1/USDT",
+      "par": "USD1/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.99934,
+      "tp": 0.9998486757180599,
+      "sl": 0.9990347945691641,
+      "estado": "FALLIDA",
+      "max_pct": 0.013008585666536262,
+      "actual_pct": -0.030540699945553824
+    },
+    {
+      "id": "bingx_1H_SMART/USDT_REBOTE_1797649410",
+      "fecha": "2026-12-19",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "SMART/USDT",
+      "par": "SMART/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.003893,
+      "tp": 0.0039313387010027154,
+      "sl": 0.003869996779398371,
+      "estado": "EN_CURSO",
+      "max_pct": 0.2825584382224435,
+      "actual_pct": -0.1027485229899845
+    },
+    {
+      "id": "bingx_1H_MBSR/USDT_COMPRA_1797649418",
+      "fecha": "2026-12-19",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "MBSR/USDT",
+      "par": "MBSR/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.07394,
+      "tp": 1.0755618582080306,
+      "sl": 1.0731290708959846,
+      "estado": "EN_CURSO",
+      "max_pct": 0.007449205728446656,
+      "actual_pct": -0.0027934521481623267
+    },
+    {
+      "id": "okx_1H_TRX/USDT_COMPRA_1797649471",
+      "fecha": "2026-12-19",
+      "hora": "00:04",
+      "exchange": "okx",
+      "symbol": "TRX/USDT",
+      "par": "TRX/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.28246,
+      "tp": 0.28462774414782654,
+      "sl": 0.28137612792608674,
+      "estado": "FALLIDA",
+      "max_pct": 0.0,
+      "actual_pct": -0.383725863454383
+    }
+  ]
 }
