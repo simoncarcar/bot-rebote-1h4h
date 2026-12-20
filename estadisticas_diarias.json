@@ -16,7 +16,7 @@
       "sl": 0.9986964354786824,
       "estado": "EN_CURSO",
       "max_pct": 0.02602055623942184,
-      "actual_pct": -0.015011859368910889
+      "actual_pct": -0.021016603116466356
     },
     {
       "id": "bingx_1H_ARB/USDT_COMPRA_1797735788",
@@ -94,9 +94,9 @@
       "entrada": 0.03568,
       "tp": 0.03703103832859831,
       "sl": 0.03500448083570085,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.6535874439461695,
-      "actual_pct": -1.3172645739910456
+      "actual_pct": -1.8932712003899943
     },
     {
       "id": "bingx_1H_LDO/USDT_COMPRA_1797739427",
@@ -128,7 +128,7 @@
       "sl": 0.1101294709890173,
       "estado": "EN_CURSO",
       "max_pct": 0.6986899563318735,
-      "actual_pct": -1.3100436681222718
+      "actual_pct": -1.4847161572052463
     },
     {
       "id": "bingx_4H_UCN/USDT_COMPRA_1797739456",
@@ -144,7 +144,7 @@
       "sl": 96.57310501113442,
       "estado": "EN_CURSO",
       "max_pct": 0.7077953132472589,
-      "actual_pct": 0.3443328550932563
+      "actual_pct": 0.3921568627450948
     },
     {
       "id": "okx_1H_XPL/USDT_COMPRA_1797739493",
@@ -160,7 +160,7 @@
       "sl": 0.02554795459105946,
       "estado": "EN_CURSO",
       "max_pct": 1.8788343558282243,
-      "actual_pct": -0.6134969325153391
+      "actual_pct": -0.8819018404907883
     },
     {
       "id": "okx_1H_BIGTIME/USDT_REBOTE_1797739499",
@@ -192,7 +192,7 @@
       "sl": 0.03138590291908344,
       "estado": "EN_CURSO",
       "max_pct": 4.312874434527434,
-      "actual_pct": 0.7519256632840084
+      "actual_pct": -1.1981904878347092
     },
     {
       "id": "okx_1H_MEGA/USDT_COMPRA_1797743075",
@@ -224,7 +224,7 @@
       "sl": 0.14847446836245679,
       "estado": "EN_CURSO",
       "max_pct": 4.419461135879055,
-      "actual_pct": 2.9592298249014672
+      "actual_pct": 0.8916456677650838
     },
     {
       "id": "bingx_1H_BOUNTY/USDT_COMPRA_1797746600",
@@ -254,9 +254,9 @@
       "entrada": 3.591,
       "tp": 3.771149383360638,
       "sl": 3.4829103699836175,
-      "estado": "EN_CURSO",
-      "max_pct": 4.831523252575877,
-      "actual_pct": 3.809523809523798
+      "estado": "ACIERTO",
+      "max_pct": 7.309941520467829,
+      "actual_pct": 5.016691265960401
     },
     {
       "id": "bingx_1H_ZKP/USDT_COMPRA_1797746628",
@@ -318,9 +318,9 @@
       "entrada": 0.03575,
       "tp": 0.03709204265741433,
       "sl": 0.03507897867129283,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.5594405594405755,
-      "actual_pct": -1.5104895104895073
+      "actual_pct": -1.8769827376424237
     },
     {
       "id": "bingx_1H_VTAI/USDT_REBOTE_1797753784",
@@ -352,7 +352,7 @@
       "sl": 1.0731861510037584,
       "estado": "EN_CURSO",
       "max_pct": 0.0009310900271008196,
-      "actual_pct": -0.022346160650274952
+      "actual_pct": -0.03445033100250291
     },
     {
       "id": "bingx_4H_BOUNTY/USDT_COMPRA_1797753867",
@@ -384,7 +384,7 @@
       "sl": 0.07658819891748832,
       "estado": "EN_CURSO",
       "max_pct": 8.81670533642691,
-      "actual_pct": 2.3201856148491897
+      "actual_pct": 7.076566125290016
     },
     {
       "id": "okx_1H_NOT/USDT_COMPRA_1797753920",
@@ -416,7 +416,7 @@
       "sl": 1.275321307840705,
       "estado": "EN_CURSO",
       "max_pct": 0.456479690522245,
-      "actual_pct": -0.3094777562862672
+      "actual_pct": -0.13152804642166616
     },
     {
       "id": "okx_4H_XDP/USDT_REBOTE_1797753960",
@@ -431,8 +431,8 @@
       "tp": 0.011265517654208225,
       "sl": 0.010047089407475064,
       "estado": "EN_CURSO",
-      "max_pct": 4.62680883472963,
-      "actual_pct": 4.226961157654227
+      "max_pct": 5.702589489718209,
+      "actual_pct": 5.036176694592536
     },
     {
       "id": "bingx_1H_ALGO/USDT_COMPRA_1797757404",
@@ -464,7 +464,7 @@
       "sl": 0.0013641758547501832,
       "estado": "EN_CURSO",
       "max_pct": 6.3579820317899145,
-      "actual_pct": 1.8659295093296553
+      "actual_pct": 0.06910850034555169
     },
     {
       "id": "okx_1H_PROS/USDT_COMPRA_1797757503",
@@ -480,7 +480,7 @@
       "sl": 0.6016790497966762,
       "estado": "EN_CURSO",
       "max_pct": 4.3975515463917505,
-      "actual_pct": 0.5798969072164847
+      "actual_pct": 3.237757731958764
     },
     {
       "id": "okx_1H_W/USDT_REBOTE_1797757516",
@@ -592,7 +592,23 @@
       "sl": 0.003043779181053379,
       "estado": "EN_CURSO",
       "max_pct": 0.6769825918762008,
-      "actual_pct": 0.6447453255963911
+      "actual_pct": 0.0
+    },
+    {
+      "id": "bingx_1H_BASED/USDT_COMPRA_1797766423",
+      "fecha": "2026-12-20",
+      "hora": "08:33",
+      "exchange": "bingx",
+      "symbol": "BASED/USDT",
+      "par": "BASED/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.06041,
+      "tp": 0.06555266270496504,
+      "sl": 0.05783866864751747,
+      "estado": "EN_CURSO",
+      "max_pct": 1.2746234067207414,
+      "actual_pct": 0.6455884787286897
     }
   ]
 }
