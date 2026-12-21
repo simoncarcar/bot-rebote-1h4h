@@ -1,5 +1,38 @@
 {
   "fecha_activa": "2026-12-21",
   "ultimo_reporte": "2026-12-20",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_HYPE/USDT_COMPRA_1797823977",
+      "fecha": "2026-12-21",
+      "hora": "00:32",
+      "exchange": "bingx",
+      "symbol": "HYPE/USDT",
+      "par": "HYPE/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 67.33,
+      "tp": 69.77435412475543,
+      "sl": 66.10782293762229,
+      "estado": "EN_CURSO",
+      "max_pct": 1.5297787019159381,
+      "actual_pct": 0.07426110203474998
+    },
+    {
+      "id": "bingx_1H_NBISB/USDT_COMPRA_1797824013",
+      "fecha": "2026-12-21",
+      "hora": "00:33",
+      "exchange": "bingx",
+      "symbol": "NBISB/USDT",
+      "par": "NBISB/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 106.88,
+      "tp": 108.94637478829084,
+      "sl": 105.84681260585458,
+      "estado": "FALLIDA",
+      "max_pct": 1.4034431137724552,
+      "actual_pct": -0.9666798223665932
+    }
+  ]
 }
