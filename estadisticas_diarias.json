@@ -16,7 +16,7 @@
       "sl": 66.10782293762229,
       "estado": "EN_CURSO",
       "max_pct": 1.5297787019159381,
-      "actual_pct": 0.17822664488341683
+      "actual_pct": -0.4901232734293752
     },
     {
       "id": "bingx_1H_NBISB/USDT_COMPRA_1797824013",
@@ -63,8 +63,8 @@
       "tp": 0.06874581618013006,
       "sl": 0.06659251029192197,
       "estado": "EN_CURSO",
-      "max_pct": 0.5192878338278978,
-      "actual_pct": 0.0
+      "max_pct": 0.608308605341237,
+      "actual_pct": 0.08902077151335978
     },
     {
       "id": "bingx_4H_POWER/USDT_COMPRA_1797825833",
@@ -80,7 +80,7 @@
       "sl": 0.1128101115294628,
       "estado": "EN_CURSO",
       "max_pct": 8.081412750673453,
-      "actual_pct": 3.000598623166706
+      "actual_pct": 4.205327746183767
     },
     {
       "id": "bingx_4H_CKB/USDT_COMPRA_1797825847",
@@ -96,7 +96,7 @@
       "sl": 0.0013765201426838888,
       "estado": "EN_CURSO",
       "max_pct": 2.038043478260875,
-      "actual_pct": 0.7472826086956482
+      "actual_pct": -0.9510869565217328
     },
     {
       "id": "okx_1H_ZETA/USDT_REBOTE_1797825886",
@@ -112,7 +112,7 @@
       "sl": 0.02116595210742279,
       "estado": "EN_CURSO",
       "max_pct": 1.761706073249893,
-      "actual_pct": 0.7881316643486325
+      "actual_pct": -0.5563282336578516
     },
     {
       "id": "bingx_1H_ADI/USDT_COMPRA_1797829380",
@@ -128,7 +128,7 @@
       "sl": 6.947421739448194,
       "estado": "EN_CURSO",
       "max_pct": 0.01722331462689805,
-      "actual_pct": -0.022964419502530732
+      "actual_pct": -0.07176381094541491
     },
     {
       "id": "bingx_1H_SNDKB/USDT_COMPRA_1797829405",
@@ -240,7 +240,7 @@
       "sl": 677.9375041374445,
       "estado": "EN_CURSO",
       "max_pct": 0.0779159683631726,
-      "actual_pct": -0.1043779953544495
+      "actual_pct": -0.16906295022198367
     },
     {
       "id": "okx_1H_XEWY/USDT_COMPRA_1797829473",
@@ -273,6 +273,22 @@
       "estado": "FALLIDA",
       "max_pct": 0.058021467943132565,
       "actual_pct": -2.4565572704483976
+    },
+    {
+      "id": "bingx_1H_QQQB/USDT_COMPRA_1797831218",
+      "fecha": "2026-12-21",
+      "hora": "02:33",
+      "exchange": "bingx",
+      "symbol": "QQQB/USDT",
+      "par": "QQQB/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 680.95,
+      "tp": 685.4700175931988,
+      "sl": 678.6899912034007,
+      "estado": "FALLIDA",
+      "max_pct": 0.01615390263600851,
+      "actual_pct": -0.331890564152922
     }
   ]
 }
