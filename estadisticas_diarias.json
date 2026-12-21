@@ -80,7 +80,7 @@
       "sl": 0.1128101115294628,
       "estado": "EN_CURSO",
       "max_pct": 8.081412750673453,
-      "actual_pct": -6.614785992217909
+      "actual_pct": -4.205327746183787
     },
     {
       "id": "bingx_4H_CKB/USDT_COMPRA_1797825847",
@@ -240,7 +240,7 @@
       "sl": 677.9375041374445,
       "estado": "EN_CURSO",
       "max_pct": 0.19258475199199454,
-      "actual_pct": -0.07056540531004941
+      "actual_pct": 0.0470436035400218
     },
     {
       "id": "okx_1H_XEWY/USDT_COMPRA_1797829473",
@@ -352,7 +352,7 @@
       "sl": 0.20860044035269498,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.3342884431709676
+      "actual_pct": -0.14326647564469663
     },
     {
       "id": "bingx_1H_VERITY/USDT_COMPRA_1797836621",
@@ -384,7 +384,7 @@
       "sl": 0.007642392940406759,
       "estado": "EN_CURSO",
       "max_pct": 2.7353376047313946,
-      "actual_pct": -0.4435682602267075
+      "actual_pct": -0.2833908329226275
     },
     {
       "id": "bingx_1H_VTAI/USDT_REBOTE_1797840175",
@@ -398,9 +398,9 @@
       "entrada": 0.010696,
       "tp": 0.011123864696233296,
       "sl": 0.010439281182260025,
-      "estado": "EN_CURSO",
-      "max_pct": 2.842183994016443,
-      "actual_pct": 2.533657442034393
+      "estado": "ACIERTO",
+      "max_pct": 4.235228122662664,
+      "actual_pct": 4.000230892233498
     },
     {
       "id": "bingx_1H_ADI/USDT_COMPRA_1797840181",
@@ -576,7 +576,119 @@
       "sl": 3.670496057283728e-07,
       "estado": "EN_CURSO",
       "max_pct": 6.319895968790644,
-      "actual_pct": 6.0338101430429125
+      "actual_pct": 6.137841352405729
+    },
+    {
+      "id": "bingx_1H_FOG/USDT_REBOTE_1797854618",
+      "fecha": "2026-12-21",
+      "hora": "09:03",
+      "exchange": "bingx",
+      "symbol": "FOG/USDT",
+      "par": "FOG/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0075492,
+      "tp": 0.0076674592878432845,
+      "sl": 0.007478244427294029,
+      "estado": "FALLIDA",
+      "max_pct": 0.21061834366555549,
+      "actual_pct": -0.9399085029668106
+    },
+    {
+      "id": "bingx_1H_EPIC/USDT_REBOTE_1797854630",
+      "fecha": "2026-12-21",
+      "hora": "09:03",
+      "exchange": "bingx",
+      "symbol": "EPIC/USDT",
+      "par": "EPIC/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.04237,
+      "tp": 0.04661346612517496,
+      "sl": 0.03982392032489502,
+      "estado": "EN_CURSO",
+      "max_pct": 9.723861222563132,
+      "actual_pct": -0.2832192589095943
+    },
+    {
+      "id": "bingx_1H_KAT/USDT_COMPRA_1797854635",
+      "fecha": "2026-12-21",
+      "hora": "09:03",
+      "exchange": "bingx",
+      "symbol": "KAT/USDT",
+      "par": "KAT/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.00227,
+      "tp": 0.002398720044554681,
+      "sl": 0.0022056399777226595,
+      "estado": "ACIERTO",
+      "max_pct": 12.334801762114552,
+      "actual_pct": 5.670486544259087
+    },
+    {
+      "id": "bingx_4H_RAINPROTOCOL/USDT_REBOTE_1797854642",
+      "fecha": "2026-12-21",
+      "hora": "09:04",
+      "exchange": "bingx",
+      "symbol": "RAINPROTOCOL/USDT",
+      "par": "RAINPROTOCOL/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.0017042,
+      "tp": 0.001844143937303111,
+      "sl": 0.0016202336376181332,
+      "estado": "EN_CURSO",
+      "max_pct": 1.4963032507921683,
+      "actual_pct": -0.39901420021123984
+    },
+    {
+      "id": "bingx_4H_USD1/USDT_COMPRA_1797854643",
+      "fecha": "2026-12-21",
+      "hora": "09:04",
+      "exchange": "bingx",
+      "symbol": "USD1/USDT",
+      "par": "USD1/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.99995,
+      "tp": 1.00175335971033,
+      "sl": 0.999048320144835,
+      "estado": "EN_CURSO",
+      "max_pct": 0.028001400069998194,
+      "actual_pct": 0.0020001000050022502
+    },
+    {
+      "id": "bingx_4H_KAT/USDT_COMPRA_1797854674",
+      "fecha": "2026-12-21",
+      "hora": "09:04",
+      "exchange": "bingx",
+      "symbol": "KAT/USDT",
+      "par": "KAT/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.00227,
+      "tp": 0.0024718294707390715,
+      "sl": 0.002169085264630464,
+      "estado": "ACIERTO",
+      "max_pct": 12.334801762114552,
+      "actual_pct": 8.891166111853375
+    },
+    {
+      "id": "okx_4H_USDG/USDT_REBOTE_1797854713",
+      "fecha": "2026-12-21",
+      "hora": "09:05",
+      "exchange": "okx",
+      "symbol": "USDG/USDT",
+      "par": "USDG/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 1.001,
+      "tp": 1.0012450238609394,
+      "sl": 1.0008529856834363,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": 0.0
     }
   ]
 }
