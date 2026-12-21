@@ -16,7 +16,7 @@
       "sl": 66.10782293762229,
       "estado": "EN_CURSO",
       "max_pct": 1.5297787019159381,
-      "actual_pct": 0.07426110203474998
+      "actual_pct": -0.28219218773206256
     },
     {
       "id": "bingx_1H_NBISB/USDT_COMPRA_1797824013",
@@ -33,6 +33,86 @@
       "estado": "FALLIDA",
       "max_pct": 1.4034431137724552,
       "actual_pct": -0.9666798223665932
+    },
+    {
+      "id": "bingx_1H_LQR/USDT_COMPRA_1797825794",
+      "fecha": "2026-12-21",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "LQR/USDT",
+      "par": "LQR/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.13597,
+      "tp": 0.1521871330153694,
+      "sl": 0.1278614334923153,
+      "estado": "FALLIDA",
+      "max_pct": 4.802529969846274,
+      "actual_pct": -5.963496732871009
+    },
+    {
+      "id": "bingx_1H_BELDEX/USDT_REBOTE_1797825796",
+      "fecha": "2026-12-21",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "BELDEX/USDT",
+      "par": "BELDEX/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0674,
+      "tp": 0.06874581618013006,
+      "sl": 0.06659251029192197,
+      "estado": "EN_CURSO",
+      "max_pct": 0.5192878338278978,
+      "actual_pct": 0.10385756676557956
+    },
+    {
+      "id": "bingx_4H_POWER/USDT_COMPRA_1797825833",
+      "fecha": "2026-12-21",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "POWER/USDT",
+      "par": "POWER/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.13364,
+      "tp": 0.17529977694107443,
+      "sl": 0.1128101115294628,
+      "estado": "EN_CURSO",
+      "max_pct": 3.2774618377731177,
+      "actual_pct": 0.8231068542352513
+    },
+    {
+      "id": "bingx_4H_CKB/USDT_COMPRA_1797825847",
+      "fecha": "2026-12-21",
+      "hora": "01:04",
+      "exchange": "bingx",
+      "symbol": "CKB/USDT",
+      "par": "CKB/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.001472,
+      "tp": 0.0016629597146322222,
+      "sl": 0.0013765201426838888,
+      "estado": "EN_CURSO",
+      "max_pct": 1.6983695652173958,
+      "actual_pct": 1.0869565217391275
+    },
+    {
+      "id": "okx_1H_ZETA/USDT_REBOTE_1797825886",
+      "fecha": "2026-12-21",
+      "hora": "01:04",
+      "exchange": "okx",
+      "symbol": "ZETA/USDT",
+      "par": "ZETA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.02157,
+      "tp": 0.022243413154295347,
+      "sl": 0.02116595210742279,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7417709782104794,
+      "actual_pct": 0.5563282336578677
     }
   ]
 }
