@@ -186,6 +186,12 @@ def sin_absorcion_fuerte(df, timeframe):
     if rango <= 0:
         return True
 
+    ult12 = df.iloc[-14:-2]
+    rango_pct_medio = ((ult12["high"] - ult12["low"]) / ult12["close"]).mean() * 100
+    tope_pct = 10.0 if timeframe == "4h" else 6.0
+    if rango_pct_medio > tope_pct:
+        return False
+
     cuerpo = abs(v["close"] - v["open"])
     mecha_sup = v["high"] - max(v["open"], v["close"])
     mecha_inf = min(v["open"], v["close"]) - v["low"]
@@ -202,7 +208,7 @@ def sin_absorcion_fuerte(df, timeframe):
             return False
         return True
 
-    if rango > (atr * 2.3):
+    if rango > (atr * 2.5):
         return False
     if (mecha_sup / rango) > 0.45 or (mecha_inf / rango) > 0.50:
         return False
@@ -273,6 +279,7 @@ def crear_exchange(nombre_real):
         "headers": headers_navegador,
         "options": {"defaultType": "spot"},
     })
+    
 def obtener_top_pares(exchange):
     tickers = exchange.fetch_tickers()
     pares_vol = []
@@ -298,7 +305,7 @@ def obtener_top_pares(exchange):
         elif symbol.startswith("NCCO"):
             continue
 
-        if vol < VOL_MIN_USDT:
+        if vol <= 0:
             continue
 
         pares_vol.append((symbol, vol))
@@ -364,18 +371,21 @@ def escanear_exchange(nombre_real, timeframe, stats):
             base_moneda = par_limpio.split("/")[0].upper()
             es_favorita = base_moneda in MIS_MONEDAS
 
-            adx_ok = v["adx"] > (14 if es_favorita else 18)
-            vol_ok = v["rvol"] >= (0.75 if es_favorita else 1.0)
+            adx_ok = v["adx"] > 18
+            vol_ok = v["rvol"] >= 1.0
             absorcion_ok = True if es_favorita else sin_absorcion_fuerte(df, timeframe)
 
             emas_bull = precio > v["ema200"] and v["ema10"] > v["ema30"] > v["ema55"]
             sqz_bull = v["sqz_val"] > 0 and v["sqz_val"] > prev["sqz_val"] and (prev["sqz_on"] or prev["sqz_val"] <= 0 or prev2["sqz_val"] <= 0)
-            rsi_bull = (42 <= v["rsi"] <= 75) if es_favorita else (45 <= v["rsi"] <= 72)
+            rsi_bull = 45 <= v["rsi"] <= 72
 
             liq_ok = detectar_liquidaciones_50x_100x(df)
-            condicion_compra = absorcion_ok and (
-                (emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull)
-                or (liq_ok and precio > v["ema30"] and v["sqz_val"] > prev["sqz_val"] and vol_ok and rsi_bull)
+            compra_fav = es_favorita and precio > v["ema10"] and precio > v["ema30"] and v["sqz_val"] > prev["sqz_val"] and (38 <= v["rsi"] <= 78)
+            condicion_compra = compra_fav or (
+                absorcion_ok and (
+                    (emas_bull and sqz_bull and adx_ok and vol_ok and rsi_bull)
+                    or (liq_ok and precio > v["ema30"] and v["sqz_val"] > prev["sqz_val"] and vol_ok and rsi_bull)
+                )
             )
 
             if condicion_compra:
@@ -398,10 +408,11 @@ def escanear_exchange(nombre_real, timeframe, stats):
             else:
                 rebote_ema = precio > v["ema10"] and precio < v["ema200"]
                 rebote_sqz = v["sqz_val"] > prev["sqz_val"] and prev["sqz_val"] > prev2["sqz_val"] and prev2["sqz_val"] < 0
-                rebote_rsi = (28 <= v["rsi"] <= 58) if es_favorita else (30 <= v["rsi"] <= 55)
-                rebote_vol = v["rvol"] >= (0.85 if es_favorita else 1.2)
+                rebote_rsi = 30 <= v["rsi"] <= 55
+                rebote_vol = v["rvol"] >= 1.2
+                rebote_fav = es_favorita and precio < v["ema200"] and (precio > v["open"] or precio > v["ema10"]) and v["sqz_val"] > prev["sqz_val"] and (25 <= v["rsi"] <= 60)
 
-                if rebote_ema and rebote_sqz and rebote_rsi and rebote_vol and absorcion_ok:
+                if rebote_fav or (rebote_ema and rebote_sqz and rebote_rsi and rebote_vol and absorcion_ok):
                     clave = f"spot_{timeframe}_{par_limpio}_REBOTE"
                     if not ya_alertado(historial, clave, cooldown_min):
                         sl = precio - (v["atr"] * 1.2)
@@ -426,6 +437,7 @@ def escanear_exchange(nombre_real, timeframe, stats):
     guardar_historial(historial)
     print(f"[{nombre_real}] Escaneo SPOT ({timeframe}) finalizado. Alertas: {len(alertas_bloque)}")
     return alertas_bloque
+
 def evaluar_operaciones_del_dia(stats):
     ops = stats.get("operaciones", [])
     if not ops:
