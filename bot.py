@@ -394,13 +394,15 @@ def escanear_exchange(nombre_real, timeframe, stats):
                     sl = precio - (v["atr"] * 1.5)
                     tp = precio + (v["atr"] * 3.0)
                     info_sup = obtener_contexto_superior(exchange, symbol, tf_superior)
+                    hora_envio = datetime.now(TZ_ARG).strftime("%d/%m %H:%M")
                     msg = (
                         f"🟢 <b>ACTIVACIÓN DEL INDICADOR SPOT {timeframe.upper()}</b>\n"
                         f"Par: <b>{prefijo_comm}{par_limpio}</b>\n"
                         f"{etiqueta_sup}: {info_sup}\n"
                         f"Precio de entrada aproximada: <b>{precio:.6g}</b>\n"
                         f"Precio de venta aproximada: <b>{tp:.6g}</b>\n"
-                        f"Precio de salida aproximada: <b>{sl:.6g}</b>"
+                        f"Precio de salida aproximada: <b>{sl:.6g}</b>\n"
+                        f"<i>Hora: {hora_envio} hs</i>"
                     )
                     alertas_bloque.append(msg)
                     historial[clave] = datetime.now(timezone.utc).isoformat()
@@ -418,6 +420,7 @@ def escanear_exchange(nombre_real, timeframe, stats):
                         sl = precio - (v["atr"] * 1.2)
                         tp = precio + (v["atr"] * 2.0)
                         info_sup = obtener_contexto_superior(exchange, symbol, tf_superior)
+                        hora_envio = datetime.now(TZ_ARG).strftime("%d/%m %H:%M")
                         msg = (
                             f"🟡 <b>ACTIVACIÓN DEL INDICADOR REBOTE {timeframe.upper()}</b>\n"
                             f"⚠️ <b>OPERACIÓN DE ALTO RIESGO</b>\n"
@@ -425,7 +428,8 @@ def escanear_exchange(nombre_real, timeframe, stats):
                             f"{etiqueta_sup}: {info_sup}\n"
                             f"Precio de entrada aproximada: <b>{precio:.6g}</b>\n"
                             f"Precio de venta aproximada: <b>{tp:.6g}</b>\n"
-                            f"Precio de salida aproximada: <b>{sl:.6g}</b>"
+                            f"Precio de salida aproximada: <b>{sl:.6g}</b>\n"
+                            f"<i>Hora: {hora_envio} hs</i>"
                         )
                         alertas_bloque.append(msg)
                         historial[clave] = datetime.now(timezone.utc).isoformat()
