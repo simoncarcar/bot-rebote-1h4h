@@ -442,14 +442,18 @@ def evaluar_operaciones_del_dia(stats):
         except Exception as e:
             print(f"Error cargando tickers para evaluar stats en {exch_name}: {e}")
 
-    for op in ops:
-        if op["estado"] != "EN_CURSO":
+        for op in ops:
+        if op["estado"] != "EN_CURSO" or op["exchange"] != "bingx":
             continue
         exch_name = op["exchange"]
         sym = op["symbol"]
         entrada = op["entrada"]
         tp = op["tp"]
         sl = op["sl"]
+
+        if sym not in tickers_cache.get(exch_name, {}):
+            continue
+
 
         try:
             tk = tickers_cache.get(exch_name, {}).get(sym)
