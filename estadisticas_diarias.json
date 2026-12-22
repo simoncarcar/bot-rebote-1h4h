@@ -224,7 +224,7 @@
       "sl": 0.13493958331230427,
       "estado": "EN_CURSO",
       "max_pct": 9.579423010079935,
-      "actual_pct": 0.2711157455683013
+      "actual_pct": 1.696211331247826
     },
     {
       "id": "bingx_1H_BLEND/USDT_COMPRA_1797912233",
@@ -272,7 +272,7 @@
       "sl": 0.999292458005286,
       "estado": "EN_CURSO",
       "max_pct": 0.01699609089909356,
-      "actual_pct": -0.024994251322193142
+      "actual_pct": -0.0349919518510704
     },
     {
       "id": "okx_1H_WLFI/USDT_REBOTE_1797912306",
@@ -335,8 +335,8 @@
       "tp": 1.0014755763819772,
       "sl": 1.0009122118090115,
       "estado": "EN_CURSO",
-      "max_pct": 0.0,
-      "actual_pct": 0.0
+      "max_pct": 0.009989012086703523,
+      "actual_pct": 0.009989012086703523
     },
     {
       "id": "okx_1H_OP/USDT_REBOTE_1797915894",
@@ -384,7 +384,7 @@
       "sl": 981.8770736550057,
       "estado": "EN_CURSO",
       "max_pct": 0.700739052842787,
-      "actual_pct": 0.04033030519959377
+      "actual_pct": 0.04436333571954856
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1797919411",
@@ -400,7 +400,23 @@
       "sl": 0.059662381415484494,
       "estado": "EN_CURSO",
       "max_pct": 2.09677419354838,
-      "actual_pct": 0.32258064516128837
+      "actual_pct": 0.4838709677419382
+    },
+    {
+      "id": "bingx_4H_QIE/USDT_REBOTE_1797921253",
+      "fecha": "2026-12-22",
+      "hora": "03:34",
+      "exchange": "bingx",
+      "symbol": "QIE/USDT",
+      "par": "QIE/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.1302,
+      "tp": 0.14256203761462832,
+      "sl": 0.12278277743122303,
+      "estado": "EN_CURSO",
+      "max_pct": 7.219662058371728,
+      "actual_pct": 6.912442396313348
     }
   ]
 }
