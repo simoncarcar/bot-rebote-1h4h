@@ -32,7 +32,7 @@
       "sl": 0.7475140626262741,
       "estado": "EN_CURSO",
       "max_pct": 0.5438387053985929,
-      "actual_pct": 0.19896538002386865
+      "actual_pct": 0.3846664013794951
     },
     {
       "id": "bingx_1H_ZEC/USDT_REBOTE_1797908582",
@@ -128,7 +128,7 @@
       "sl": 5.6938444098343615,
       "estado": "EN_CURSO",
       "max_pct": 0.5047867711053076,
-      "actual_pct": 0.24369016536118773
+      "actual_pct": 0.1044386422976541
     },
     {
       "id": "okx_1H_ZRO/USDT_REBOTE_1797908682",
@@ -144,7 +144,7 @@
       "sl": 0.6378122933338739,
       "estado": "EN_CURSO",
       "max_pct": 0.7416563658838112,
-      "actual_pct": 0.43263288009889134
+      "actual_pct": 0.49443757725586845
     },
     {
       "id": "okx_1H_DATA/USDT_REBOTE_1797908684",
@@ -192,7 +192,7 @@
       "sl": 0.185618730804024,
       "estado": "EN_CURSO",
       "max_pct": 0.6929637526652577,
-      "actual_pct": 0.3198294243070454
+      "actual_pct": 0.4264392324093939
     },
     {
       "id": "okx_1H_ORDI/USDT_REBOTE_1797908691",
@@ -209,6 +209,118 @@
       "estado": "FALLIDA",
       "max_pct": 0.5985267034990746,
       "actual_pct": -1.1482405119647408
+    },
+    {
+      "id": "bingx_1H_POWER/USDT_COMPRA_1797912197",
+      "fecha": "2026-12-22",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "POWER/USDT",
+      "par": "POWER/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.14385,
+      "tp": 0.16167083337539148,
+      "sl": 0.13493958331230427,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3475842891901289,
+      "actual_pct": -0.36148766075772865
+    },
+    {
+      "id": "bingx_1H_BLEND/USDT_COMPRA_1797912233",
+      "fecha": "2026-12-22",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "BLEND/USDT",
+      "par": "BLEND/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.03839,
+      "tp": 0.04161702746912431,
+      "sl": 0.03677648626543784,
+      "estado": "FALLIDA",
+      "max_pct": 6.303724928366758,
+      "actual_pct": -4.202953202818854
+    },
+    {
+      "id": "bingx_1H_NEO/USDT_REBOTE_1797912235",
+      "fecha": "2026-12-22",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 1.334,
+      "tp": 1.3583739213724,
+      "sl": 1.31937564717656,
+      "estado": "EN_CURSO",
+      "max_pct": 0.1499250374812595,
+      "actual_pct": 0.1499250374812595
+    },
+    {
+      "id": "bingx_4H_USD1/USDT_COMPRA_1797912242",
+      "fecha": "2026-12-22",
+      "hora": "01:04",
+      "exchange": "bingx",
+      "symbol": "USD1/USDT",
+      "par": "USD1/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 1.00023,
+      "tp": 1.0021050839894279,
+      "sl": 0.999292458005286,
+      "estado": "EN_CURSO",
+      "max_pct": 0.012997010687538214,
+      "actual_pct": -0.03599172190395369
+    },
+    {
+      "id": "okx_1H_WLFI/USDT_REBOTE_1797912306",
+      "fecha": "2026-12-22",
+      "hora": "01:05",
+      "exchange": "okx",
+      "symbol": "WLFI/USDT",
+      "par": "WLFI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.006224,
+      "tp": 0.006415788762795021,
+      "sl": 0.0061089267423229884,
+      "estado": "FALLIDA",
+      "max_pct": 0.30526992287917604,
+      "actual_pct": -1.8488633945535335
+    },
+    {
+      "id": "okx_1H_PI/USDT_REBOTE_1797912309",
+      "fecha": "2026-12-22",
+      "hora": "01:05",
+      "exchange": "okx",
+      "symbol": "PI/USDT",
+      "par": "PI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.05189,
+      "tp": 0.05295870642652311,
+      "sl": 0.051248776144086135,
+      "estado": "EN_CURSO",
+      "max_pct": 0.21198689535555792,
+      "actual_pct": 0.19271535941415083
+    },
+    {
+      "id": "okx_1H_TIA/USDT_REBOTE_1797912313",
+      "fecha": "2026-12-22",
+      "hora": "01:05",
+      "exchange": "okx",
+      "symbol": "TIA/USDT",
+      "par": "TIA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.2314,
+      "tp": 0.23661117785205496,
+      "sl": 0.228273293288767,
+      "estado": "EN_CURSO",
+      "max_pct": 0.5617977528089868,
+      "actual_pct": 0.17286084701815535
     }
   ]
 }
