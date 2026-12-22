@@ -32,7 +32,7 @@
       "sl": 0.058456560153257967,
       "estado": "EN_CURSO",
       "max_pct": 3.624382207578255,
-      "actual_pct": 1.812191103789133
+      "actual_pct": -0.16474464579900483
     },
     {
       "id": "bingx_1H_KORUB/USDT_REBOTE_1797955717",
@@ -80,7 +80,7 @@
       "sl": 44506.91815904094,
       "estado": "EN_CURSO",
       "max_pct": 0.1998839058122846,
-      "actual_pct": -0.9970493641703484
+      "actual_pct": -0.6420074418788245
     },
     {
       "id": "bingx_4H_OPENEDEN/USDT_REBOTE_1797955755",
@@ -96,7 +96,7 @@
       "sl": 0.05322435245484301,
       "estado": "EN_CURSO",
       "max_pct": 3.624382207578255,
-      "actual_pct": 1.812191103789133
+      "actual_pct": -0.16474464579900483
     },
     {
       "id": "bingx_1H_C98/USDT_COMPRA_1797957221",
@@ -128,7 +128,7 @@
       "sl": 1.0731258565555828,
       "estado": "EN_CURSO",
       "max_pct": 0.005586800253263528,
-      "actual_pct": 0.005586800253263528
+      "actual_pct": -0.020484934261993836
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_COMPRA_1797962611",
@@ -144,7 +144,7 @@
       "sl": 0.05893736468563841,
       "estado": "EN_CURSO",
       "max_pct": 1.779935275080901,
-      "actual_pct": 0.0
+      "actual_pct": -1.9417475728155336
     }
   ]
 }
