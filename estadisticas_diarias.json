@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-23",
   "ultimo_reporte": "2026-12-22",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_HINT/USDT_COMPRA_1797994876",
+      "fecha": "2026-12-23",
+      "hora": "00:01",
+      "exchange": "bingx",
+      "symbol": "HINT/USDT",
+      "par": "HINT/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.0009917,
+      "tp": 0.0009954539625142895,
+      "sl": 0.0009898230187428555,
+      "estado": "EN_CURSO",
+      "max_pct": 0.04033477866290307,
+      "actual_pct": -0.020167389331462466
+    }
+  ]
 }
