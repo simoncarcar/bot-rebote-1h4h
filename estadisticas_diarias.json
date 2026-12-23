@@ -16,7 +16,71 @@
       "sl": 0.0009898230187428555,
       "estado": "EN_CURSO",
       "max_pct": 0.04033477866290307,
-      "actual_pct": 0.0
+      "actual_pct": -0.0504184733286343
+    },
+    {
+      "id": "bingx_1H_BSB/USDT_COMPRA_1797998634",
+      "fecha": "2026-12-23",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "BSB/USDT",
+      "par": "BSB/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.0634,
+      "tp": 0.07169281964629287,
+      "sl": 0.05925359017685356,
+      "estado": "EN_CURSO",
+      "max_pct": 2.2082018927444773,
+      "actual_pct": -0.3154574132491985
+    },
+    {
+      "id": "bingx_4H_ASTER/USDT_REBOTE_1797998650",
+      "fecha": "2026-12-23",
+      "hora": "01:04",
+      "exchange": "bingx",
+      "symbol": "ASTER/USDT",
+      "par": "ASTER/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.396,
+      "tp": 0.4138681117722178,
+      "sl": 0.3852791329366694,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3282828282828202,
+      "actual_pct": -0.02525252525253649
+    },
+    {
+      "id": "bingx_4H_XCH/USDT_REBOTE_1797998663",
+      "fecha": "2026-12-23",
+      "hora": "01:04",
+      "exchange": "bingx",
+      "symbol": "XCH/USDT",
+      "par": "XCH/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.869,
+      "tp": 0.964030305586328,
+      "sl": 0.8119818166482032,
+      "estado": "EN_CURSO",
+      "max_pct": 1.1392405063291162,
+      "actual_pct": -0.483314154200228
+    },
+    {
+      "id": "bingx_4H_CFX/USDT_REBOTE_1797998668",
+      "fecha": "2026-12-23",
+      "hora": "01:04",
+      "exchange": "bingx",
+      "symbol": "CFX/USDT",
+      "par": "CFX/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.02907,
+      "tp": 0.03054301025840504,
+      "sl": 0.028186193844956974,
+      "estado": "EN_CURSO",
+      "max_pct": 0.6535947712418393,
+      "actual_pct": 0.03439972480221212
     }
   ]
 }
