@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-24",
   "ultimo_reporte": "2026-12-23",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_NEO/USDT_COMPRA_1798081414",
+      "fecha": "2026-12-24",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.412,
+      "tp": 1.4537527887996278,
+      "sl": 1.391123605600186,
+      "estado": "EN_CURSO",
+      "max_pct": 0.42492917847025535,
+      "actual_pct": -0.14164305949008513
+    }
+  ]
 }
