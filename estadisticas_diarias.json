@@ -16,7 +16,23 @@
       "sl": 0.05206103443445731,
       "estado": "EN_CURSO",
       "max_pct": 0.7155635062611887,
-      "actual_pct": 0.1788908765653003
+      "actual_pct": 0.0
+    },
+    {
+      "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798173213",
+      "fecha": "2026-12-25",
+      "hora": "01:33",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0559,
+      "tp": 0.057794990714267906,
+      "sl": 0.054763005571439254,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7155635062611887,
+      "actual_pct": 0.0
     }
   ]
 }
