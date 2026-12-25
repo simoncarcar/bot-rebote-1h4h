@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-25",
   "ultimo_reporte": "2026-12-24",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_4H_OPENEDEN/USDT_REBOTE_1798171466",
+      "fecha": "2026-12-25",
+      "hora": "01:04",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.0559,
+      "tp": 0.06229827594257115,
+      "sl": 0.05206103443445731,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7155635062611887,
+      "actual_pct": 0.1788908765653003
+    }
+  ]
 }
