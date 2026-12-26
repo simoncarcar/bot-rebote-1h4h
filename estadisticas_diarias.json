@@ -16,7 +16,7 @@
       "sl": 1.8409561284389615,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": 0.0
+      "actual_pct": -0.08138462373175936
     },
     {
       "id": "bingx_1H_ULTIMA/USDT_COMPRA_1798257796",
@@ -176,7 +176,7 @@
       "sl": 1555.6586706596927,
       "estado": "EN_CURSO",
       "max_pct": 0.4488974393163004,
-      "actual_pct": 0.17524143317015503
+      "actual_pct": 0.24571896607553734
     },
     {
       "id": "bingx_1H_OMI/USDT_REBOTE_1798282990",
@@ -191,8 +191,8 @@
       "tp": 0.00013284374218074674,
       "sl": 0.00012525375469155196,
       "estado": "EN_CURSO",
-      "max_pct": 3.434816549570647,
-      "actual_pct": 2.029664324746299
+      "max_pct": 3.669008587041379,
+      "actual_pct": 3.669008587041379
     },
     {
       "id": "bingx_1H_ADA/USDT_REBOTE_1798282993",
@@ -224,7 +224,7 @@
       "sl": 0.132521166654058,
       "estado": "EN_CURSO",
       "max_pct": 2.6987325700703413,
-      "actual_pct": -0.1623963800370544
+      "actual_pct": -0.638513039691155
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798283005",
@@ -240,7 +240,7 @@
       "sl": 0.5318109233550758,
       "estado": "EN_CURSO",
       "max_pct": 0.5565862708719855,
-      "actual_pct": 0.18552875695732854
+      "actual_pct": 0.3710575139146571
     },
     {
       "id": "bingx_1H_MAGIC/USDT_COMPRA_1798283020",
@@ -254,9 +254,9 @@
       "entrada": 0.0815,
       "tp": 0.08568726998183737,
       "sl": 0.07940636500908133,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.226993865030676,
-      "actual_pct": -2.208588957055227
+      "actual_pct": -2.56887728947077
     },
     {
       "id": "bingx_1H_VANA/USDT_COMPRA_1798284803",
@@ -289,6 +289,22 @@
       "estado": "ACIERTO",
       "max_pct": 26.178010471204193,
       "actual_pct": 6.843847483530865
+    },
+    {
+      "id": "bingx_1H_VVV/USDT_COMPRA_1798293803",
+      "fecha": "2026-12-26",
+      "hora": "11:03",
+      "exchange": "bingx",
+      "symbol": "VVV/USDT",
+      "par": "VVV/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 33.248,
+      "tp": 34.42002453022093,
+      "sl": 32.661987734889536,
+      "estado": "FALLIDA",
+      "max_pct": 0.23460057747835347,
+      "actual_pct": -1.7625489205680398
     }
   ]
 }
