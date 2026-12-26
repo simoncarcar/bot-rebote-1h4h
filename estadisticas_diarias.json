@@ -46,9 +46,25 @@
       "entrada": 0.0559,
       "tp": 0.05780137735580657,
       "sl": 0.05475917358651605,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.3577817531305882,
-      "actual_pct": -1.6100178890876533
+      "actual_pct": -2.04083437116985
+    },
+    {
+      "id": "bingx_1H_TOWNS/USDT_COMPRA_1798263222",
+      "fecha": "2026-12-26",
+      "hora": "02:33",
+      "exchange": "bingx",
+      "symbol": "TOWNS/USDT",
+      "par": "TOWNS/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.000678,
+      "tp": 0.0007633396822785661,
+      "sl": 0.0006353301588607169,
+      "estado": "EN_CURSO",
+      "max_pct": 2.5073746312684335,
+      "actual_pct": -0.884955752212395
     }
   ]
 }
