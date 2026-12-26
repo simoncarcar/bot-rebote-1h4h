@@ -17,6 +17,38 @@
       "estado": "EN_CURSO",
       "max_pct": 0.0,
       "actual_pct": -0.08138462373175936
+    },
+    {
+      "id": "bingx_1H_ULTIMA/USDT_COMPRA_1798257796",
+      "fecha": "2026-12-26",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "ULTIMA/USDT",
+      "par": "ULTIMA/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1013.11,
+      "tp": 1033.5646430877523,
+      "sl": 1002.8826784561239,
+      "estado": "FALLIDA",
+      "max_pct": 0.07797771219314424,
+      "actual_pct": -1.0094976403229745
+    },
+    {
+      "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798257815",
+      "fecha": "2026-12-26",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0559,
+      "tp": 0.05780137735580657,
+      "sl": 0.05475917358651605,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3577817531305882,
+      "actual_pct": -0.3577817531305882
     }
   ]
 }
