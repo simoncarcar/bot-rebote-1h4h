@@ -16,7 +16,7 @@
       "sl": 1.8409561284389615,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.08138462373175936
+      "actual_pct": 0.0
     },
     {
       "id": "bingx_1H_ULTIMA/USDT_COMPRA_1798257796",
@@ -64,7 +64,7 @@
       "sl": 0.0006353301588607169,
       "estado": "EN_CURSO",
       "max_pct": 2.5073746312684335,
-      "actual_pct": 1.032448377581114
+      "actual_pct": -1.3274336283185844
     }
   ]
 }
