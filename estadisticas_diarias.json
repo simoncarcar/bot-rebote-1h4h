@@ -16,7 +16,7 @@
       "sl": 1.8409561284389615,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": 0.0
+      "actual_pct": -0.08138462373175936
     },
     {
       "id": "bingx_1H_ULTIMA/USDT_COMPRA_1798257796",
@@ -64,7 +64,7 @@
       "sl": 0.0006353301588607169,
       "estado": "EN_CURSO",
       "max_pct": 3.834808259587018,
-      "actual_pct": -2.212389380530979
+      "actual_pct": -2.802359882005904
     },
     {
       "id": "bingx_1H_VTAI/USDT_REBOTE_1798268577",
@@ -78,9 +78,9 @@
       "entrada": 0.0066026,
       "tp": 0.006824412202906563,
       "sl": 0.006469512678256063,
-      "estado": "EN_CURSO",
-      "max_pct": 2.954896555902222,
-      "actual_pct": 2.9367218974343356
+      "estado": "ACIERTO",
+      "max_pct": 3.495592645321536,
+      "actual_pct": 3.359467526528385
     },
     {
       "id": "bingx_1H_ADA/USDT_REBOTE_1798268590",
@@ -96,7 +96,7 @@
       "sl": 0.12681867282008194,
       "estado": "EN_CURSO",
       "max_pct": 0.0781249999999914,
-      "actual_pct": -0.31250000000000894
+      "actual_pct": -0.5468750000000048
     },
     {
       "id": "bingx_1H_SKYAI/USDT_COMPRA_1798275788",
@@ -113,6 +113,22 @@
       "estado": "FALLIDA",
       "max_pct": 0.7870916961826142,
       "actual_pct": -8.824624784155537
+    },
+    {
+      "id": "bingx_1H_PIEVERSE/USDT_COMPRA_1798277610",
+      "fecha": "2026-12-26",
+      "hora": "06:33",
+      "exchange": "bingx",
+      "symbol": "PIEVERSE/USDT",
+      "par": "PIEVERSE/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 4.1339,
+      "tp": 4.302111421589937,
+      "sl": 4.049794289205031,
+      "estado": "EN_CURSO",
+      "max_pct": 1.8626478627930032,
+      "actual_pct": 0.919228815404346
     }
   ]
 }
