@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-26",
   "ultimo_reporte": "2026-12-25",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_SISC/USDT_COMPRA_1798254183",
+      "fecha": "2026-12-26",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "SISC/USDT",
+      "par": "SISC/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.8431,
+      "tp": 1.8473877431220767,
+      "sl": 1.8409561284389615,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": 0.0
+    }
+  ]
 }
