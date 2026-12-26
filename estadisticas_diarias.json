@@ -16,7 +16,7 @@
       "sl": 1.8409561284389615,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": 0.0
+      "actual_pct": -0.08138462373175936
     },
     {
       "id": "bingx_1H_ULTIMA/USDT_COMPRA_1798257796",
@@ -64,7 +64,39 @@
       "sl": 0.0006353301588607169,
       "estado": "EN_CURSO",
       "max_pct": 2.5073746312684335,
-      "actual_pct": -1.3274336283185844
+      "actual_pct": -3.2448377581120935
+    },
+    {
+      "id": "bingx_1H_VTAI/USDT_REBOTE_1798268577",
+      "fecha": "2026-12-26",
+      "hora": "04:02",
+      "exchange": "bingx",
+      "symbol": "VTAI/USDT",
+      "par": "VTAI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0066026,
+      "tp": 0.006824412202906563,
+      "sl": 0.006469512678256063,
+      "estado": "EN_CURSO",
+      "max_pct": 0.1226789446581589,
+      "actual_pct": 0.0969315118286759
+    },
+    {
+      "id": "bingx_1H_ADA/USDT_REBOTE_1798268590",
+      "fecha": "2026-12-26",
+      "hora": "04:03",
+      "exchange": "bingx",
+      "symbol": "ADA/USDT",
+      "par": "ADA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.128,
+      "tp": 0.12996887863319678,
+      "sl": 0.12681867282008194,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0781249999999914,
+      "actual_pct": -0.0781249999999914
     }
   ]
 }
