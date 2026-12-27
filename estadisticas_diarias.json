@@ -16,7 +16,7 @@
       "sl": 1.840912237104325,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.08138462373175936
+      "actual_pct": 0.0
     },
     {
       "id": "bingx_1H_ADA/USDT_REBOTE_1798344196",
@@ -32,7 +32,7 @@
       "sl": 0.1256652515242245,
       "estado": "EN_CURSO",
       "max_pct": 0.07905138339920077,
-      "actual_pct": 0.0
+      "actual_pct": 0.07905138339920077
     },
     {
       "id": "bingx_1H_USDD/USDT_COMPRA_1798344226",
@@ -48,7 +48,7 @@
       "sl": 0.9942383211955298,
       "estado": "EN_CURSO",
       "max_pct": 0.0801362315937116,
-      "actual_pct": 0.04006811579686136
+      "actual_pct": 0.0
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798346026",
