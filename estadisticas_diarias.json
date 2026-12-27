@@ -48,7 +48,7 @@
       "sl": 0.9942383211955298,
       "estado": "EN_CURSO",
       "max_pct": 0.0801362315937116,
-      "actual_pct": -0.29049383952719765
+      "actual_pct": -0.2203746368826986
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798346026",
@@ -128,7 +128,7 @@
       "sl": 1.378191522287133,
       "estado": "EN_CURSO",
       "max_pct": 1.5064562410330078,
-      "actual_pct": -0.1434720229555238
+      "actual_pct": -0.5021520803443253
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798355028",
@@ -160,7 +160,7 @@
       "sl": 49214.07535060789,
       "estado": "EN_CURSO",
       "max_pct": 1.4977724917854336,
-      "actual_pct": -0.1338319188824146
+      "actual_pct": -0.005281512689746647
     },
     {
       "id": "bingx_1H_ETH/USDT_COMPRA_1798358573",
@@ -352,7 +352,7 @@
       "sl": 0.20817445150115507,
       "estado": "EN_CURSO",
       "max_pct": 0.28653295128939327,
-      "actual_pct": 0.04775549188156112
+      "actual_pct": -0.04775549188156112
     },
     {
       "id": "bingx_1H_USST/USDT_REBOTE_1798362215",
@@ -784,7 +784,7 @@
       "sl": 0.9935750387967901,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.2405291641611614
+      "actual_pct": -0.1703748246141546
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798376625",
@@ -960,7 +960,7 @@
       "sl": 0.002762874349097039,
       "estado": "EN_CURSO",
       "max_pct": 0.0,
-      "actual_pct": -0.10818608005769798
+      "actual_pct": -0.1803101334294914
     },
     {
       "id": "bingx_4H_NEO/USDT_COMPRA_1798387472",
@@ -976,7 +976,7 @@
       "sl": 1.3676932952908887,
       "estado": "EN_CURSO",
       "max_pct": 0.6401137980085433,
-      "actual_pct": -0.9957325746799441
+      "actual_pct": -1.3513513513513447
     },
     {
       "id": "bingx_1H_ZEC/USDT_COMPRA_1798394581",
@@ -1216,7 +1216,7 @@
       "sl": 1568.1684421023351,
       "estado": "EN_CURSO",
       "max_pct": 0.2519361761687011,
-      "actual_pct": -1.5825324251189734
+      "actual_pct": -1.3697863207987298
     },
     {
       "id": "bingx_4H_LQR/USDT_COMPRA_1798401836",
@@ -1232,7 +1232,7 @@
       "sl": 0.14046791232813988,
       "estado": "EN_CURSO",
       "max_pct": 0.17993551753201997,
-      "actual_pct": -1.2836292124309383
+      "actual_pct": -2.638162383443259
     },
     {
       "id": "bingx_4H_LINK/USDT_COMPRA_1798401838",
@@ -1264,7 +1264,7 @@
       "sl": 0.5283173086110077,
       "estado": "EN_CURSO",
       "max_pct": 0.7380073800738013,
-      "actual_pct": -1.6605166051660532
+      "actual_pct": -1.4760147601476026
     },
     {
       "id": "bingx_1H_TOTT/USDT_REBOTE_1798405385",
