@@ -280,8 +280,9 @@ def crear_exchange(nombre_real):
         "options": {"defaultType": "spot"},
     })
     
-def obtener_top_pares(exchange):
-    tickers = exchange.fetch_tickers()
+def obtener_top_pares(exchange, tickers=None):
+    if tickers is None:
+        tickers = exchange.fetch_tickers()
     pares_vol = []
     pares_gainers = []
     commodities_encontrados = []
@@ -335,7 +336,7 @@ def obtener_top_pares(exchange):
 
     return lista_final
 
-def escanear_exchange(nombre_real, timeframe, stats):
+def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=None):
     cooldown_map = {"1h": 180, "4h": 480}
     cooldown_min = cooldown_map.get(timeframe, 180)
     tf_superior = "4h" if timeframe == "1h" else "1d"
@@ -343,8 +344,10 @@ def escanear_exchange(nombre_real, timeframe, stats):
 
     print(f"Escaneando {nombre_real.upper()} - SPOT ({timeframe})...")
     try:
-        exchange = crear_exchange(nombre_real)
-        top_pares = obtener_top_pares(exchange)
+        if exchange is None:
+            exchange = crear_exchange(nombre_real)
+        if top_pares is None:
+            top_pares = obtener_top_pares(exchange)
     except Exception as e:
         print(f"Sin acceso a {nombre_real} (spot {timeframe}): {e}")
         return []
@@ -442,19 +445,22 @@ def escanear_exchange(nombre_real, timeframe, stats):
     print(f"[{nombre_real}] Escaneo SPOT ({timeframe}) finalizado. Alertas: {len(alertas_bloque)}")
     return alertas_bloque
 
-def evaluar_operaciones_del_dia(stats):
+def evaluar_operaciones_del_dia(stats, exchanges_cache=None, tickers_cache=None):
     ops = stats.get("operaciones", [])
     if not ops:
         return
 
-    exchanges_cache = {}
-    tickers_cache = {}
+    if exchanges_cache is None:
+        exchanges_cache = {}
+    if tickers_cache is None:
+        tickers_cache = {}
 
     for exch_name in set(op["exchange"] for op in ops):
         try:
-            ex = crear_exchange(exch_name)
-            exchanges_cache[exch_name] = ex
-            tickers_cache[exch_name] = ex.fetch_tickers()
+            if exch_name not in exchanges_cache:
+                exchanges_cache[exch_name] = crear_exchange(exch_name)
+            if exch_name not in tickers_cache:
+                tickers_cache[exch_name] = exchanges_cache[exch_name].fetch_tickers()
         except Exception as e:
             print(f"Error cargando tickers para evaluar stats en {exch_name}: {e}")
 
