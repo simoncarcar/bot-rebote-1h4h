@@ -32,7 +32,7 @@
       "sl": 0.1256652515242245,
       "estado": "EN_CURSO",
       "max_pct": 0.07905138339920077,
-      "actual_pct": 0.0
+      "actual_pct": 0.07905138339920077
     },
     {
       "id": "bingx_1H_USDD/USDT_COMPRA_1798344226",
@@ -48,7 +48,23 @@
       "sl": 0.9942383211955298,
       "estado": "EN_CURSO",
       "max_pct": 0.0801362315937116,
-      "actual_pct": 0.06010217369528648
+      "actual_pct": 0.0
+    },
+    {
+      "id": "bingx_1H_NEO/USDT_REBOTE_1798346026",
+      "fecha": "2026-12-27",
+      "hora": "01:33",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 1.384,
+      "tp": 1.4050796328781547,
+      "sl": 1.371352220273107,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3612716763005864,
+      "actual_pct": 0.21676300578035504
     }
   ]
 }
