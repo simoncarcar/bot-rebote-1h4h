@@ -286,11 +286,23 @@ def obtener_top_pares(exchange, tickers=None):
     pares_vol = []
     pares_gainers = []
     commodities_encontrados = []
-    prefijos_excluir = ("NCSK", "NCFX", "NCID")
-    monedas_estables = ("USDC/USDT", "FDUSD/USDT", "TUSD/USDT", "USDP/USDT", "BUSD/USDT", "DAI/USDT", "EUR/USDT")
+        prefijos_excluir = ("NCSK", "NCFX", "NCID")
+    monedas_estables = (
+        "USDC/USDT", "FDUSD/USDT", "TUSD/USDT", "USDP/USDT",
+        "BUSD/USDT", "DAI/USDT", "EUR/USDT", "USDD/USDT", "PYUSD/USDT",
+    )
+    bases_excluir = {
+        "STETH", "BETH", "MSTRX", "INTCB", "NVDAON",
+        "XQQQ", "XTQQQ", "XAAPL", "XTSLA", "XAVGO", "XMU", "XTSEM",
+    }
 
     for symbol, data in tickers.items():
-        if symbol.startswith(prefijos_excluir) or symbol.startswith(monedas_estables):
+        base = symbol.split("/")[0].upper()
+        if (
+            symbol.startswith(prefijos_excluir)
+            or symbol.startswith(monedas_estables)
+            or base in bases_excluir
+        ):
             continue
 
         es_valido = symbol.endswith("/USDT") and ":" not in symbol
@@ -306,7 +318,7 @@ def obtener_top_pares(exchange, tickers=None):
         elif symbol.startswith("NCCO"):
             continue
 
-        if vol <= 0:
+        if vol < VOL_MIN_USDT:
             continue
 
         pares_vol.append((symbol, vol))
@@ -318,7 +330,7 @@ def obtener_top_pares(exchange, tickers=None):
             pares_gainers.append((symbol, float(pct)))
 
     pares_vol.sort(key=lambda item: item[1], reverse=True)
-    lista_final = [p[0] for p in pares_vol[:150]]
+    lista_final = [p[0] for p in pares_vol[:200]]
 
     for sym_c in commodities_encontrados:
         if sym_c not in lista_final:
