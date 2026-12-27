@@ -31,8 +31,8 @@
       "tp": 0.12789124745962582,
       "sl": 0.1256652515242245,
       "estado": "EN_CURSO",
-      "max_pct": 0.39525691699604776,
-      "actual_pct": 0.23715415019762426
+      "max_pct": 0.8695652173912963,
+      "actual_pct": 0.8695652173912963
     },
     {
       "id": "bingx_1H_USDD/USDT_COMPRA_1798344226",
@@ -48,7 +48,7 @@
       "sl": 0.9942383211955298,
       "estado": "EN_CURSO",
       "max_pct": 0.0801362315937116,
-      "actual_pct": -0.15025543423819954
+      "actual_pct": 0.020034057898436243
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798346026",
@@ -63,8 +63,8 @@
       "tp": 1.4050796328781547,
       "sl": 1.371352220273107,
       "estado": "EN_CURSO",
-      "max_pct": 0.8670520231213881,
-      "actual_pct": 0.5780346820809255
+      "max_pct": 1.156069364161851,
+      "actual_pct": 1.0115606936416195
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798351403",
@@ -79,8 +79,72 @@
       "tp": 0.05290530044535484,
       "sl": 0.05001681973278709,
       "estado": "EN_CURSO",
-      "max_pct": 0.9784735812133081,
-      "actual_pct": 0.5870841487279876
+      "max_pct": 1.3698630136986287,
+      "actual_pct": -0.39138943248532054
+    },
+    {
+      "id": "bingx_1H_ADA/USDT_REBOTE_1798354997",
+      "fecha": "2026-12-27",
+      "hora": "04:03",
+      "exchange": "bingx",
+      "symbol": "ADA/USDT",
+      "par": "ADA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.1273,
+      "tp": 0.12855377937014947,
+      "sl": 0.1265477323779103,
+      "estado": "FALLIDA",
+      "max_pct": 0.23566378633149623,
+      "actual_pct": -0.590940787187499
+    },
+    {
+      "id": "bingx_1H_MSTRX/USDT_COMPRA_1798355014",
+      "fecha": "2026-12-27",
+      "hora": "04:03",
+      "exchange": "bingx",
+      "symbol": "MSTRX/USDT",
+      "par": "MSTRX/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 65.94,
+      "tp": 67.20158351825603,
+      "sl": 65.30920824087198,
+      "estado": "EN_CURSO",
+      "max_pct": 0.21231422505307943,
+      "actual_pct": 0.16681831968456087
+    },
+    {
+      "id": "bingx_1H_NEO/USDT_COMPRA_1798355028",
+      "fecha": "2026-12-27",
+      "hora": "04:03",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.394,
+      "tp": 1.4256169554257336,
+      "sl": 1.378191522287133,
+      "estado": "EN_CURSO",
+      "max_pct": 0.4304160688665714,
+      "actual_pct": 0.2869440459110476
+    },
+    {
+      "id": "bingx_1H_DOT/USDT_REBOTE_1798355028",
+      "fecha": "2026-12-27",
+      "hora": "04:03",
+      "exchange": "bingx",
+      "symbol": "DOT/USDT",
+      "par": "DOT/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.54,
+      "tp": 0.5488680954365216,
+      "sl": 0.5346791427380871,
+      "estado": "EN_CURSO",
+      "max_pct": 0.7407407407407414,
+      "actual_pct": 0.7407407407407414
     }
   ]
 }
