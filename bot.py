@@ -286,7 +286,7 @@ def obtener_top_pares(exchange, tickers=None):
     pares_vol = []
     pares_gainers = []
     commodities_encontrados = []
-        prefijos_excluir = ("NCSK", "NCFX", "NCID")
+    prefijos_excluir = ("NCSK", "NCFX", "NCID")
     monedas_estables = (
         "USDC/USDT", "FDUSD/USDT", "TUSD/USDT", "USDP/USDT",
         "BUSD/USDT", "DAI/USDT", "EUR/USDT", "USDD/USDT", "PYUSD/USDT",
