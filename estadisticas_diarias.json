@@ -1,5 +1,54 @@
 {
   "fecha_activa": "2026-12-27",
   "ultimo_reporte": "2026-12-26",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_SISC/USDT_COMPRA_1798344192",
+      "fecha": "2026-12-27",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "SISC/USDT",
+      "par": "SISC/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.8431,
+      "tp": 1.84747552579135,
+      "sl": 1.840912237104325,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0,
+      "actual_pct": -0.08138462373175936
+    },
+    {
+      "id": "bingx_1H_ADA/USDT_REBOTE_1798344196",
+      "fecha": "2026-12-27",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "ADA/USDT",
+      "par": "ADA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.1265,
+      "tp": 0.12789124745962582,
+      "sl": 0.1256652515242245,
+      "estado": "EN_CURSO",
+      "max_pct": 0.07905138339920077,
+      "actual_pct": 0.0
+    },
+    {
+      "id": "bingx_1H_USDD/USDT_COMPRA_1798344226",
+      "fecha": "2026-12-27",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "USDD/USDT",
+      "par": "USDD/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.9983,
+      "tp": 1.0064233576089403,
+      "sl": 0.9942383211955298,
+      "estado": "EN_CURSO",
+      "max_pct": 0.0801362315937116,
+      "actual_pct": 0.06010217369528648
+    }
+  ]
 }
