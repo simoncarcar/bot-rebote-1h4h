@@ -32,7 +32,7 @@
       "sl": 0.12147340000000001,
       "estado": "EN_CURSO",
       "max_pct": 0.16168148746967811,
-      "actual_pct": -1.3742926434923257
+      "actual_pct": -1.0509296685529583
     },
     {
       "id": "bingx_4H_VTAI/USDT_REBOTE_1798444991",
@@ -46,9 +46,25 @@
       "entrada": 0.0065192,
       "tp": 0.007733259289924004,
       "sl": 0.005792218389267064,
+      "estado": "FALLIDA",
+      "max_pct": 1.895938151920477,
+      "actual_pct": -11.151392973569399
+    },
+    {
+      "id": "bingx_1H_BELDEX/USDT_REBOTE_1798448581",
+      "fecha": "2026-12-28",
+      "hora": "06:03",
+      "exchange": "bingx",
+      "symbol": "BELDEX/USDT",
+      "par": "BELDEX/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.06597,
+      "tp": 0.0690637040962089,
+      "sl": 0.06411748257712042,
       "estado": "EN_CURSO",
-      "max_pct": 0.5092649404834906,
-      "actual_pct": 0.4969934961344971
+      "max_pct": 0.7730786721236874,
+      "actual_pct": -0.5911778080945906
     }
   ]
 }
