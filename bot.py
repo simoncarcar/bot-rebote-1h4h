@@ -590,7 +590,7 @@ def escanear_giro_btc(nombre_real, timeframe, exchange=None, historial=None):
     symbol = "BTC/USDT"
     try:
         if exchange is None:
-            exchange = crear_exchange(nombre_real, False)
+            exchange = crear_exchange(nombre_real)
         if not exchange:
             return []
         ohlcv = obtener_velas_seguro(exchange, symbol, timeframe=timeframe, limit=230)
