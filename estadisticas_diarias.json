@@ -32,7 +32,23 @@
       "sl": 0.12147340000000001,
       "estado": "EN_CURSO",
       "max_pct": 0.16168148746967811,
-      "actual_pct": -0.5658852061439015
+      "actual_pct": -1.4551333872271703
+    },
+    {
+      "id": "bingx_4H_VTAI/USDT_REBOTE_1798444991",
+      "fecha": "2026-12-28",
+      "hora": "05:03",
+      "exchange": "bingx",
+      "symbol": "VTAI/USDT",
+      "par": "VTAI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.0065192,
+      "tp": 0.007733259289924004,
+      "sl": 0.005792218389267064,
+      "estado": "EN_CURSO",
+      "max_pct": 0.07516259663761693,
+      "actual_pct": 0.06595901337586846
     }
   ]
 }
