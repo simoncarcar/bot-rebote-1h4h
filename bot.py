@@ -403,7 +403,7 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
                 )
             )
 
-                        if condicion_compra:
+            if condicion_compra:
                 clave = f"spot_{timeframe}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
                     sl = precio - (v["atr"] * 1.5)
