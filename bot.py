@@ -585,6 +585,75 @@ def verificar_y_enviar_reporte_diario(stats):
     stats["ultimo_reporte"] = fecha_reportar
     stats["fecha_activa"] = hoy_str if ahora_arg.hour == 0 else (ahora_arg + timedelta(hours=1)).strftime("%Y-%m-%d")
     stats["operaciones"] = []
+    
+def escanear_giro_btc(nombre_real, timeframe, exchange=None, historial=None):
+    symbol = "BTC/USDT"
+    try:
+        if exchange is None:
+            exchange = crear_exchange(nombre_real, False)
+        if not exchange:
+            return []
+        ohlcv = obtener_velas_seguro(exchange, symbol, timeframe=timeframe, limit=230)
+        if not ohlcv or len(ohlcv) < 35:
+            return []
+
+        df = pd.DataFrame(ohlcv, columns=["timestamp", "open", "high", "low", "close", "volume"])
+        df = calcular_indicadores(df)
+    except Exception as e:
+        print(f"[{nombre_real}] Error leyendo BTC ({timeframe}): {e}")
+        return []
+
+    guardar_local = historial is None
+    if historial is None:
+        historial = cargar_historial()
+    alertas_btc = []
+
+    v_viva = df.iloc[-1]
+    v = df.iloc[-2]
+    prev = df.iloc[-3]
+
+    umbral_brusco = 1.0 if timeframe == "1h" else 1.8
+    var_viva = ((v_viva["close"] - v_viva["open"]) / v_viva["open"]) * 100
+    var_cerrada = ((v["close"] - v["open"]) / v["open"]) * 100
+
+    # 1. Giro brusco a la baja (vela viva o última cerrada con volumen)
+    if var_viva <= -umbral_brusco and v_viva["rvol"] >= 1.3:
+        var_brusca = var_viva
+        precio_brusco = v_viva["close"]
+    elif var_cerrada <= -umbral_brusco and v["rvol"] >= 1.3:
+        var_brusca = var_cerrada
+        precio_brusco = v["close"]
+    else:
+        var_brusca = None
+        precio_brusco = None
+
+    if var_brusca is not None:
+        clave = f"btc_giro_spot_{timeframe}_BRUSCO_BAJA"
+        if not ya_alertado(historial, clave, 45):
+            msg = (
+                f"🚨 <b>BTC CAYENDO CON FUERZA ({timeframe.upper()})</b>\n"
+                f"Precio actual: <b>{precio_brusco:.6g}</b> ({var_brusca:+.2f}%)\n"
+                f"🛑 <b>Si tenés operaciones abiertas en 1H o 4H, evaluá salir</b> o mover tu salida al precio de entrada si ya subieron."
+            )
+            alertas_btc.append(msg)
+            historial[clave] = datetime.now(timezone.utc).isoformat()
+
+    # 2. Cambio normal a la baja (cruce de EMA10 y EMA30 en última vela cerrada)
+    cruce_baja = v["ema10"] < v["ema30"] and prev["ema10"] >= prev["ema30"]
+    if cruce_baja:
+        clave = f"btc_giro_spot_{timeframe}_NORMAL_BAJA"
+        if not ya_alertado(historial, clave, 90):
+            msg = (
+                f"🧭 <b>BTC CAMBIANDO A LA BAJA ({timeframe.upper()})</b>\n"
+                f"Precio actual: <b>{v['close']:.6g}</b> ({var_cerrada:+.2f}%)\n"
+                f"⚠️ <b>Precaución:</b> si tenés operaciones abiertas en 1H o 4H, cuidá tu salida o asegurá ganancias."
+            )
+            alertas_btc.append(msg)
+            historial[clave] = datetime.now(timezone.utc).isoformat()
+
+    if guardar_local:
+        guardar_historial(historial)
+    return alertas_btc
 
 if __name__ == "__main__":
     stats = cargar_stats()
@@ -594,6 +663,8 @@ if __name__ == "__main__":
         alertas_exch = []
         alertas_exch.extend(escanear_exchange(exch, "1h", stats))
         alertas_exch.extend(escanear_exchange(exch, "4h", stats))
+        alertas_exch.extend(escanear_giro_btc(exch, "1h"))
+        alertas_exch.extend(escanear_giro_btc(exch, "4h"))
 
         if alertas_exch:
             for bloque in alertas_exch:
