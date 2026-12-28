@@ -111,8 +111,8 @@
       "tp": 1.390581,
       "sl": 1.3257,
       "estado": "EN_CURSO",
-      "max_pct": 0.4444444444444448,
-      "actual_pct": 0.4444444444444448
+      "max_pct": 0.666666666666659,
+      "actual_pct": 0.5185185185185107
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798459379",
@@ -128,7 +128,23 @@
       "sl": 0.508676,
       "estado": "EN_CURSO",
       "max_pct": 0.19305019305019322,
-      "actual_pct": 0.0
+      "actual_pct": -0.5791505791505797
+    },
+    {
+      "id": "bingx_1H_SOL/USDT_REBOTE_1798462980",
+      "fecha": "2026-12-28",
+      "hora": "10:03",
+      "exchange": "bingx",
+      "symbol": "SOL/USDT",
+      "par": "SOL/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 58.8,
+      "tp": 60.567527999999996,
+      "sl": 57.7416,
+      "estado": "EN_CURSO",
+      "max_pct": 0.221088435374154,
+      "actual_pct": 0.05102040816326724
     }
   ]
 }
