@@ -56,8 +56,13 @@ def cargar_historial():
     return {}
 
 def guardar_historial(historial):
+    limite_utc = datetime.now(timezone.utc) - timedelta(hours=48)
+    historial = {
+        k: ts for k, ts in historial.items()
+        if datetime.fromisoformat(ts) >= limite_utc
+    }
     with open(HISTORIAL_FILE, "w", encoding="utf-8") as f:
-        json.dump(historial, f, indent=2)
+        json.dump(historial, f, indent=2, ensure_ascii=False)
 
 def ya_alertado(historial, clave, minutos_espera):
     ahora = datetime.now(timezone.utc)
