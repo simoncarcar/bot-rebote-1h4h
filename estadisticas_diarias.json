@@ -1,5 +1,38 @@
 {
   "fecha_activa": "2026-12-28",
   "ultimo_reporte": "2026-12-27",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_VTAI/USDT_REBOTE_1798437780",
+      "fecha": "2026-12-28",
+      "hora": "03:03",
+      "exchange": "bingx",
+      "symbol": "VTAI/USDT",
+      "par": "VTAI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.006389,
+      "tp": 0.006616258723558551,
+      "sl": 0.006252916932000868,
+      "estado": "FALLIDA",
+      "max_pct": 0.23477852559086332,
+      "actual_pct": -2.1299588041811224
+    },
+    {
+      "id": "bingx_1H_ADA/USDT_REBOTE_1798437790",
+      "fecha": "2026-12-28",
+      "hora": "03:03",
+      "exchange": "bingx",
+      "symbol": "ADA/USDT",
+      "par": "ADA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.1237,
+      "tp": 0.127418422,
+      "sl": 0.12147340000000001,
+      "estado": "EN_CURSO",
+      "max_pct": 0.16168148746967811,
+      "actual_pct": 0.08084074373483345
+    }
+  ]
 }
