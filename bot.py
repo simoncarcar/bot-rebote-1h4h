@@ -403,7 +403,7 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
                 )
             )
 
-            if condicion_compra:
+                        if condicion_compra:
                 clave = f"spot_{timeframe}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
                     sl = precio - (v["atr"] * 1.5)
@@ -413,10 +413,9 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
                     msg = (
                         f"🟢 <b>ACTIVACIÓN DEL INDICADOR SPOT {timeframe.upper()}</b>\n"
                         f"Par: <b>{prefijo_comm}{par_limpio}</b>\n"
-                        f"{etiqueta_sup}: {info_sup}\n"
                         f"Precio de entrada aproximada: <b>{precio:.6g}</b>\n"
-                        f"Precio de venta aproximada: <b>{tp:.6g}</b>\n"
-                        f"Precio de salida aproximada: <b>{sl:.6g}</b>\n"
+                        f"TP-GANANCIA precio venta: <b>{tp:.6g}</b>\n"
+                        f"SL- Precio Perdida Controlada: <b>{sl:.6g}</b>\n"
                         f"<i>Hora: {hora_envio} hs</i>"
                     )
                     alertas_bloque.append(msg)
@@ -440,10 +439,9 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
                             f"🟡 <b>ACTIVACIÓN DEL INDICADOR REBOTE {timeframe.upper()}</b>\n"
                             f"⚠️ <b>OPERACIÓN DE ALTO RIESGO</b>\n"
                             f"Par: <b>{prefijo_comm}{par_limpio}</b>\n"
-                            f"{etiqueta_sup}: {info_sup}\n"
                             f"Precio de entrada aproximada: <b>{precio:.6g}</b>\n"
-                            f"Precio de venta aproximada: <b>{tp:.6g}</b>\n"
-                            f"Precio de salida aproximada: <b>{sl:.6g}</b>\n"
+                            f"TP-GANANCIA precio venta: <b>{tp:.6g}</b>\n"
+                            f"SL- Precio Perdida Controlada: <b>{sl:.6g}</b>\n"
                             f"<i>Hora: {hora_envio} hs</i>"
                         )
                         alertas_bloque.append(msg)
@@ -452,6 +450,7 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
 
         except Exception as e:
             print(f"[{nombre_real}] Error analizando {symbol}: {e}")
+
 
     guardar_historial(historial)
     print(f"[{nombre_real}] Escaneo SPOT ({timeframe}) finalizado. Alertas: {len(alertas_bloque)}")
