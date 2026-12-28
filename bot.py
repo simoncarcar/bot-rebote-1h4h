@@ -406,8 +406,9 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
             if condicion_compra:
                 clave = f"spot_{timeframe}_{par_limpio}_LONG"
                 if not ya_alertado(historial, clave, cooldown_min):
-                    sl = precio - (v["atr"] * 1.5)
-                    tp = precio + (v["atr"] * 3.0)
+                    dist_sl = max(v["atr"] * 1.5, precio * (0.02 if timeframe == "1h" else 0.035))
+                    sl = precio - dist_sl
+                    tp = precio + (dist_sl * 1.5)
                     info_sup = obtener_contexto_superior(exchange, symbol, tf_superior)
                     hora_envio = datetime.now(TZ_ARG).strftime("%d/%m %H:%M")
                     msg = (
@@ -431,8 +432,9 @@ def escanear_exchange(nombre_real, timeframe, stats, exchange=None, top_pares=No
                 if rebote_fav or (rebote_ema and rebote_sqz and rebote_rsi and rebote_vol and absorcion_ok):
                     clave = f"spot_{timeframe}_{par_limpio}_REBOTE"
                     if not ya_alertado(historial, clave, cooldown_min):
-                        sl = precio - (v["atr"] * 1.2)
-                        tp = precio + (v["atr"] * 2.0)
+                        dist_sl = max(v["atr"] * 1.2, precio * (0.018 if timeframe == "1h" else 0.03))
+                        sl = precio - dist_sl
+                        tp = precio + (dist_sl * 1.67)
                         info_sup = obtener_contexto_superior(exchange, symbol, tf_superior)
                         hora_envio = datetime.now(TZ_ARG).strftime("%d/%m %H:%M")
                         msg = (
