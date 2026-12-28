@@ -112,7 +112,7 @@
       "sl": 1.3257,
       "estado": "EN_CURSO",
       "max_pct": 0.4444444444444448,
-      "actual_pct": -0.07407407407408236
+      "actual_pct": 0.4444444444444448
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798459379",
@@ -127,7 +127,7 @@
       "tp": 0.53357108,
       "sl": 0.508676,
       "estado": "EN_CURSO",
-      "max_pct": 0.0,
+      "max_pct": 0.19305019305019322,
       "actual_pct": 0.0
     }
   ]
