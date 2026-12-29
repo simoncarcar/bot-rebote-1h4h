@@ -16,7 +16,7 @@
       "sl": 47912.249,
       "estado": "EN_CURSO",
       "max_pct": 0.8296575683600146,
-      "actual_pct": -1.2683357861159965
+      "actual_pct": -1.2996918595910731
     },
     {
       "id": "bingx_1H_LINK/USDT_COMPRA_1798515191",
@@ -32,7 +32,7 @@
       "sl": 7.42252,
       "estado": "EN_CURSO",
       "max_pct": 2.534988117243203,
-      "actual_pct": -0.6205439662001546
+      "actual_pct": -0.42249801954053373
     },
     {
       "id": "bingx_1H_ADA/USDT_COMPRA_1798515193",
@@ -112,7 +112,7 @@
       "sl": 7.45945,
       "estado": "EN_CURSO",
       "max_pct": 0.4657179818887398,
-      "actual_pct": -2.6261319534282053
+      "actual_pct": -2.432082794307899
     },
     {
       "id": "bingx_4H_NEO/USDT_REBOTE_1798518811",
@@ -208,7 +208,7 @@
       "sl": 58.9862,
       "estado": "EN_CURSO",
       "max_pct": 0.3821232762917494,
-      "actual_pct": -1.2128260508390047
+      "actual_pct": -1.1297557733842827
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798522399",
@@ -224,7 +224,7 @@
       "sl": 0.511622,
       "estado": "EN_CURSO",
       "max_pct": 0.7677543186180429,
-      "actual_pct": -1.1516314779270642
+      "actual_pct": -0.5758157389635321
     },
     {
       "id": "bingx_1H_TOTT/USDT_REBOTE_1798524184",
@@ -239,7 +239,7 @@
       "tp": 0.009270539999999999,
       "sl": 0.008837999999999999,
       "estado": "EN_CURSO",
-      "max_pct": 0.0,
+      "max_pct": 1.1111111111111238,
       "actual_pct": 0.0
     },
     {
@@ -352,7 +352,7 @@
       "sl": 0.509658,
       "estado": "EN_CURSO",
       "max_pct": 0.3853564547206169,
-      "actual_pct": -0.7707129094412338
+      "actual_pct": -0.19267822736030846
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_COMPRA_1798545793",
@@ -384,7 +384,7 @@
       "sl": 0.50052,
       "estado": "EN_CURSO",
       "max_pct": 0.5813953488372098,
-      "actual_pct": -0.19379844961240328
+      "actual_pct": 0.38759689922480656
     },
     {
       "id": "bingx_4H_OPENEDEN/USDT_REBOTE_1798547615",
@@ -398,9 +398,9 @@
       "entrada": 0.0497,
       "tp": 0.05532793176612558,
       "sl": 0.046329980978367914,
-      "estado": "EN_CURSO",
-      "max_pct": 9.859154929577468,
-      "actual_pct": 8.249496981891348
+      "estado": "ACIERTO",
+      "max_pct": 11.468812877263575,
+      "actual_pct": 11.323806370474008
     }
   ]
 }
