@@ -416,7 +416,7 @@
       "sl": 0.05031459132206617,
       "estado": "EN_CURSO",
       "max_pct": 6.307977736549153,
-      "actual_pct": -0.18552875695733367
+      "actual_pct": -1.6697588126159644
     },
     {
       "id": "bingx_4H_SOL/USDT_REBOTE_1798560196",
@@ -432,7 +432,7 @@
       "sl": 57.8023,
       "estado": "EN_CURSO",
       "max_pct": 0.7551602617888836,
-      "actual_pct": -1.2753817754656906
+      "actual_pct": -0.8726296358449456
     },
     {
       "id": "bingx_4H_ZEC/USDT_COMPRA_1798560196",
@@ -448,7 +448,7 @@
       "sl": 814.1591488216424,
       "estado": "EN_CURSO",
       "max_pct": 4.450755343970209,
-      "actual_pct": -0.12019514034549995
+      "actual_pct": 0.3605854210364999
     },
     {
       "id": "bingx_4H_OPENEDEN/USDT_COMPRA_1798560206",
@@ -464,7 +464,23 @@
       "sl": 0.047674084993838815,
       "estado": "EN_CURSO",
       "max_pct": 5.725190839694648,
-      "actual_pct": 2.6717557251908364
+      "actual_pct": 1.1450381679389243
+    },
+    {
+      "id": "bingx_1H_NEO/USDT_REBOTE_1798570985",
+      "fecha": "2026-12-29",
+      "hora": "16:03",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 1.344,
+      "tp": 1.3844006400000002,
+      "sl": 1.319808,
+      "estado": "EN_CURSO",
+      "max_pct": 0.29761904761904784,
+      "actual_pct": -0.07440476190477023
     }
   ]
 }
