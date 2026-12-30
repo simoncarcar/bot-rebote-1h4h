@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-30",
   "ultimo_reporte": "2026-12-29",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_ADA/USDT_REBOTE_1798599784",
+      "fecha": "2026-12-30",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "ADA/USDT",
+      "par": "ADA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.1227,
+      "tp": 0.126388362,
+      "sl": 0.1204914,
+      "estado": "EN_CURSO",
+      "max_pct": 0.651996740016296,
+      "actual_pct": 0.0
+    }
+  ]
 }
