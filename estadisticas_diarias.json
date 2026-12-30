@@ -16,7 +16,23 @@
       "sl": 0.1204914,
       "estado": "EN_CURSO",
       "max_pct": 0.651996740016296,
-      "actual_pct": -0.16299918500407964
+      "actual_pct": -0.6519967400163073
+    },
+    {
+      "id": "bingx_4H_OPENEDEN/USDT_COMPRA_1798603395",
+      "fecha": "2026-12-30",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.0539,
+      "tp": 0.06115943976751477,
+      "sl": 0.0490603734883235,
+      "estado": "EN_CURSO",
+      "max_pct": 3.7105751391465582,
+      "actual_pct": 0.9276437847866298
     }
   ]
 }
