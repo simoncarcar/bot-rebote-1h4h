@@ -78,9 +78,9 @@
       "entrada": 0.7697,
       "tp": 0.81010925,
       "sl": 0.7427605,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.3118097960244196,
-      "actual_pct": -3.2610107834221136
+      "actual_pct": -3.5000000000000004
     },
     {
       "id": "bingx_4H_COINDEPO/USDT_REBOTE_1798689820",
@@ -112,7 +112,7 @@
       "sl": 1.3023505843183005,
       "estado": "EN_CURSO",
       "max_pct": 3.127326880119139,
-      "actual_pct": -1.63812360387193
+      "actual_pct": -2.233804914370814
     },
     {
       "id": "bingx_1H_COINDEPO/USDT_COMPRA_1798693386",
@@ -318,9 +318,9 @@
       "entrada": 0.1272,
       "tp": 0.13669624300523514,
       "sl": 0.12086917132984325,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 3.9308176100628964,
-      "actual_pct": -2.8301886792452877
+      "actual_pct": -4.977066564588648
     },
     {
       "id": "bingx_4H_\ud83d\udee2\ufe0f PETR\u00d3LEO - WTIC/USDT_REBOTE_1798704208",
@@ -414,9 +414,9 @@
       "entrada": 51268.58,
       "tp": 53960.18045,
       "sl": 49474.1797,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.16446720388978922,
-      "actual_pct": -3.0062467109485027
+      "actual_pct": -3.500000000000002
     },
     {
       "id": "bingx_4H_ETH/USDT_COMPRA_1798705999",
@@ -430,9 +430,9 @@
       "entrada": 1645.73,
       "tp": 1732.130825,
       "sl": 1588.12945,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 0.3779477800125189,
-      "actual_pct": -2.009442618169441
+      "actual_pct": -3.5000000000000067
     },
     {
       "id": "bingx_4H_SOL/USDT_COMPRA_1798706002",
@@ -448,7 +448,7 @@
       "sl": 58.9036,
       "estado": "EN_CURSO",
       "max_pct": 3.2273918741808636,
-      "actual_pct": -1.9167758846657958
+      "actual_pct": -2.6703800786369634
     },
     {
       "id": "bingx_4H_XRP/USDT_REBOTE_1798706002",
@@ -478,9 +478,9 @@
       "entrada": 0.1295,
       "tp": 0.13629875,
       "sl": 0.12496750000000001,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.0810810810810692,
-      "actual_pct": -3.0888030888030915
+      "actual_pct": -3.499999999999996
     },
     {
       "id": "bingx_4H_DOT/USDT_COMPRA_1798706013",
@@ -558,9 +558,9 @@
       "entrada": 1633.31,
       "tp": 1682.3093,
       "sl": 1600.6438,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.141240793235828,
-      "actual_pct": -1.264303775768217
+      "actual_pct": -1.9999999999999933
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798714990",
@@ -608,7 +608,7 @@
       "sl": 2.0336705200000003,
       "estado": "EN_CURSO",
       "max_pct": 0.23255881193577002,
-      "actual_pct": -0.385172520472978
+      "actual_pct": -0.5874688098443823
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798718599",
@@ -622,9 +622,9 @@
       "entrada": 1.337,
       "tp": 1.37719022,
       "sl": 1.312934,
-      "estado": "EN_CURSO",
+      "estado": "FALLIDA",
       "max_pct": 1.6454749439042646,
-      "actual_pct": -1.1967090501121924
+      "actual_pct": -1.799999999999994
     },
     {
       "id": "bingx_1H_DOT/USDT_COMPRA_1798718599",
@@ -720,7 +720,7 @@
       "sl": 0.9801274,
       "estado": "EN_CURSO",
       "max_pct": 0.12898323217981794,
-      "actual_pct": 0.07998960135183765
+      "actual_pct": 0.07299051123355159
     },
     {
       "id": "bingx_4H_HYPE/USDT_COMPRA_1798732994",
@@ -736,7 +736,23 @@
       "sl": 67.8009,
       "estado": "EN_CURSO",
       "max_pct": 1.565613435809841,
-      "actual_pct": -0.17079419299744455
+      "actual_pct": -0.5266154284087738
+    },
+    {
+      "id": "bingx_4H_ETH/USDT_COMPRA_1798734807",
+      "fecha": "2026-12-31",
+      "hora": "13:33",
+      "exchange": "bingx",
+      "symbol": "ETH/USDT",
+      "par": "ETH/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 1609.78,
+      "tp": 1694.29345,
+      "sl": 1553.4377,
+      "estado": "EN_CURSO",
+      "max_pct": 2.187876604256484,
+      "actual_pct": -1.0709537949285002
     }
   ]
 }
