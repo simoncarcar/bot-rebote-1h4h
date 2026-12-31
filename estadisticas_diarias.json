@@ -1,5 +1,22 @@
 {
   "fecha_activa": "2026-12-31",
   "ultimo_reporte": "2026-12-30",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_OPENEDEN/USDT_COMPRA_1798686188",
+      "fecha": "2026-12-31",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.0498,
+      "tp": 0.052392087209668425,
+      "sl": 0.04807194186022104,
+      "estado": "EN_CURSO",
+      "max_pct": 0.6024096385542201,
+      "actual_pct": 0.40160642570282273
+    }
+  ]
 }
