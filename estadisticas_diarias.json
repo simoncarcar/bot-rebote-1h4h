@@ -16,7 +16,7 @@
       "sl": 0.04807194186022104,
       "estado": "EN_CURSO",
       "max_pct": 0.6024096385542201,
-      "actual_pct": -0.6024096385542064
+      "actual_pct": -2.409638554216867
     },
     {
       "id": "bingx_1H_ADA/USDT_COMPRA_1798687989",
@@ -31,8 +31,88 @@
       "tp": 0.13328199999999998,
       "sl": 0.12681199999999998,
       "estado": "EN_CURSO",
-      "max_pct": 0.2318392581143914,
-      "actual_pct": -0.07727975270478284
+      "max_pct": 0.4636785162287614,
+      "actual_pct": 0.4636785162287614
+    },
+    {
+      "id": "bingx_1H_ETH/USDT_COMPRA_1798689795",
+      "fecha": "2026-12-31",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "ETH/USDT",
+      "par": "ETH/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1644.96,
+      "tp": 1694.3088,
+      "sl": 1612.0608,
+      "estado": "EN_CURSO",
+      "max_pct": 0.4285818500145872,
+      "actual_pct": 0.13191810135201298
+    },
+    {
+      "id": "bingx_1H_DOT/USDT_COMPRA_1798689807",
+      "fecha": "2026-12-31",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "DOT/USDT",
+      "par": "DOT/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 0.551,
+      "tp": 0.5675300000000001,
+      "sl": 0.53998,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3629764065335756,
+      "actual_pct": 0.3629764065335756
+    },
+    {
+      "id": "bingx_4H_XRP/USDT_COMPRA_1798689813",
+      "fecha": "2026-12-31",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "XRP/USDT",
+      "par": "XRP/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "4H",
+      "entrada": 0.7697,
+      "tp": 0.81010925,
+      "sl": 0.7427605,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3118097960244196,
+      "actual_pct": 0.05196829933739846
+    },
+    {
+      "id": "bingx_4H_COINDEPO/USDT_REBOTE_1798689820",
+      "fecha": "2026-12-31",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "COINDEPO/USDT",
+      "par": "COINDEPO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 0.10189,
+      "tp": 0.107621743355216,
+      "sl": 0.09845781835017005,
+      "estado": "EN_CURSO",
+      "max_pct": 0.5594268328589667,
+      "actual_pct": 0.02944351751889513
+    },
+    {
+      "id": "bingx_4H_NEO/USDT_REBOTE_1798689822",
+      "fecha": "2026-12-31",
+      "hora": "01:03",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "4H",
+      "entrada": 1.343,
+      "tp": 1.410884524188438,
+      "sl": 1.3023505843183005,
+      "estado": "EN_CURSO",
+      "max_pct": 0.1489203276247209,
+      "actual_pct": 0.0
     }
   ]
 }
