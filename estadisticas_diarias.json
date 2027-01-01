@@ -16,7 +16,7 @@
       "sl": 0.728644,
       "estado": "EN_CURSO",
       "max_pct": 0.20215633423181356,
-      "actual_pct": -0.05390835579514231
+      "actual_pct": 0.16172506738544187
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798772589",
@@ -32,7 +32,7 @@
       "sl": 1.2913299999999999,
       "estado": "EN_CURSO",
       "max_pct": 0.4562737642585556,
-      "actual_pct": -1.1406844106463805
+      "actual_pct": -0.532319391634973
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798772590",
@@ -47,8 +47,8 @@
       "tp": 0.53975144,
       "sl": 0.514568,
       "estado": "EN_CURSO",
-      "max_pct": 0.38167938931297746,
-      "actual_pct": 0.38167938931297746
+      "max_pct": 1.335877862595421,
+      "actual_pct": 1.1450381679389323
     },
     {
       "id": "bingx_1H_LINK/USDT_REBOTE_1798772591",
@@ -63,8 +63,8 @@
       "tp": 7.64201514,
       "sl": 7.285457999999999,
       "estado": "EN_CURSO",
-      "max_pct": 0.12131014961585579,
-      "actual_pct": -0.2695781102574414
+      "max_pct": 0.43132497641191575,
+      "actual_pct": 0.404367165386174
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798772591",
@@ -95,8 +95,56 @@
       "tp": 0.12772744,
       "sl": 0.121768,
       "estado": "EN_CURSO",
-      "max_pct": 0.32258064516128837,
-      "actual_pct": 0.0806451612903249
+      "max_pct": 0.8870967741935403,
+      "actual_pct": 0.8870967741935403
+    },
+    {
+      "id": "bingx_1H_XRP/USDT_REBOTE_1798785189",
+      "fecha": "2027-01-01",
+      "hora": "03:33",
+      "exchange": "bingx",
+      "symbol": "XRP/USDT",
+      "par": "XRP/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.7401,
+      "tp": 0.762347406,
+      "sl": 0.7267781999999999,
+      "estado": "EN_CURSO",
+      "max_pct": 0.4593973787326131,
+      "actual_pct": 0.4188623159032552
+    },
+    {
+      "id": "bingx_1H_NEO/USDT_REBOTE_1798785196",
+      "fecha": "2027-01-01",
+      "hora": "03:33",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 1.302,
+      "tp": 1.34113812,
+      "sl": 1.278564,
+      "estado": "EN_CURSO",
+      "max_pct": 0.46082949308755805,
+      "actual_pct": 0.46082949308755805
+    },
+    {
+      "id": "bingx_1H_LINK/USDT_REBOTE_1798785197",
+      "fecha": "2027-01-01",
+      "hora": "03:33",
+      "exchange": "bingx",
+      "symbol": "LINK/USDT",
+      "par": "LINK/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 7.385,
+      "tp": 7.6069930999999995,
+      "sl": 7.25207,
+      "estado": "EN_CURSO",
+      "max_pct": 0.893703452945157,
+      "actual_pct": 0.86662153012864
     }
   ]
 }
