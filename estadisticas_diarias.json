@@ -1,5 +1,86 @@
 {
   "fecha_activa": "2027-01-01",
   "ultimo_reporte": "2026-12-31",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_XRP/USDT_REBOTE_1798772584",
+      "fecha": "2027-01-01",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "XRP/USDT",
+      "par": "XRP/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.742,
+      "tp": 0.76430452,
+      "sl": 0.728644,
+      "estado": "EN_CURSO",
+      "max_pct": 0.20215633423181356,
+      "actual_pct": 0.17520215633422748
+    },
+    {
+      "id": "bingx_1H_NEO/USDT_REBOTE_1798772589",
+      "fecha": "2027-01-01",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "NEO/USDT",
+      "par": "NEO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 1.315,
+      "tp": 1.3545289,
+      "sl": 1.2913299999999999,
+      "estado": "EN_CURSO",
+      "max_pct": 0.3802281368821381,
+      "actual_pct": 0.3802281368821381
+    },
+    {
+      "id": "bingx_1H_DOT/USDT_REBOTE_1798772590",
+      "fecha": "2027-01-01",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "DOT/USDT",
+      "par": "DOT/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.524,
+      "tp": 0.53975144,
+      "sl": 0.514568,
+      "estado": "EN_CURSO",
+      "max_pct": 0.38167938931297746,
+      "actual_pct": 0.38167938931297746
+    },
+    {
+      "id": "bingx_1H_LINK/USDT_REBOTE_1798772591",
+      "fecha": "2027-01-01",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "LINK/USDT",
+      "par": "LINK/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 7.419,
+      "tp": 7.64201514,
+      "sl": 7.285457999999999,
+      "estado": "EN_CURSO",
+      "max_pct": 0.12131014961585579,
+      "actual_pct": 0.10783124410297894
+    },
+    {
+      "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798772591",
+      "fecha": "2027-01-01",
+      "hora": "00:03",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0468,
+      "tp": 0.04840488498983946,
+      "sl": 0.04583899102404823,
+      "estado": "EN_CURSO",
+      "max_pct": 0.21367521367520498,
+      "actual_pct": 0.21367521367520498
+    }
+  ]
 }
