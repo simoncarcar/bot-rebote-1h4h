@@ -16,7 +16,7 @@
       "sl": 0.728644,
       "estado": "EN_CURSO",
       "max_pct": 0.20215633423181356,
-      "actual_pct": -0.21563342318059917
+      "actual_pct": -0.05390835579514231
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798772589",
@@ -32,7 +32,7 @@
       "sl": 1.2913299999999999,
       "estado": "EN_CURSO",
       "max_pct": 0.4562737642585556,
-      "actual_pct": -0.9125475285171112
+      "actual_pct": -1.1406844106463805
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798772590",
@@ -48,7 +48,7 @@
       "sl": 0.514568,
       "estado": "EN_CURSO",
       "max_pct": 0.38167938931297746,
-      "actual_pct": 0.19083969465648873
+      "actual_pct": 0.38167938931297746
     },
     {
       "id": "bingx_1H_LINK/USDT_REBOTE_1798772591",
@@ -64,7 +64,7 @@
       "sl": 7.285457999999999,
       "estado": "EN_CURSO",
       "max_pct": 0.12131014961585579,
-      "actual_pct": -0.4582827874376575
+      "actual_pct": -0.2695781102574414
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798772591",
@@ -81,6 +81,22 @@
       "estado": "FALLIDA",
       "max_pct": 1.0683760683760692,
       "actual_pct": -2.0534379828029277
+    },
+    {
+      "id": "bingx_1H_ADA/USDT_REBOTE_1798783384",
+      "fecha": "2027-01-01",
+      "hora": "03:03",
+      "exchange": "bingx",
+      "symbol": "ADA/USDT",
+      "par": "ADA/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.124,
+      "tp": 0.12772744,
+      "sl": 0.121768,
+      "estado": "EN_CURSO",
+      "max_pct": 0.32258064516128837,
+      "actual_pct": 0.0806451612903249
     }
   ]
 }
