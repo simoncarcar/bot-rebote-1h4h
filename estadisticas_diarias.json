@@ -448,7 +448,7 @@
       "sl": 58.9036,
       "estado": "EN_CURSO",
       "max_pct": 3.2273918741808636,
-      "actual_pct": -1.7693315858453444
+      "actual_pct": -2.375491480996061
     },
     {
       "id": "bingx_4H_XRP/USDT_REBOTE_1798706002",
@@ -608,7 +608,7 @@
       "sl": 2.0336705200000003,
       "estado": "EN_CURSO",
       "max_pct": 0.23255881193577002,
-      "actual_pct": -0.15121623536146186
+      "actual_pct": -0.422566975106667
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798718599",
@@ -720,7 +720,7 @@
       "sl": 0.9801274,
       "estado": "EN_CURSO",
       "max_pct": 0.12898323217981794,
-      "actual_pct": 0.052993110895597724
+      "actual_pct": 0.05099337086178901
     },
     {
       "id": "bingx_4H_HYPE/USDT_COMPRA_1798732994",
@@ -736,7 +736,7 @@
       "sl": 67.8009,
       "estado": "EN_CURSO",
       "max_pct": 1.9925989183034323,
-      "actual_pct": -0.6689439225732975
+      "actual_pct": -0.7970395673213809
     },
     {
       "id": "bingx_4H_ETH/USDT_COMPRA_1798734807",
@@ -752,7 +752,7 @@
       "sl": 1553.4377,
       "estado": "EN_CURSO",
       "max_pct": 2.187876604256484,
-      "actual_pct": -0.9516828386487555
+      "actual_pct": -1.2125880555106898
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798750980",
@@ -768,7 +768,7 @@
       "sl": 0.045233485469493025,
       "estado": "EN_CURSO",
       "max_pct": 0.6465517241379347,
-      "actual_pct": 0.4310344827586331
+      "actual_pct": 0.21551724137931655
     },
     {
       "id": "bingx_1H_XRP/USDT_REBOTE_1798758176",
@@ -784,7 +784,7 @@
       "sl": 0.728644,
       "estado": "EN_CURSO",
       "max_pct": 0.4177897574123978,
-      "actual_pct": -0.16172506738544187
+      "actual_pct": -0.43126684636118334
     },
     {
       "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798761790",
@@ -800,7 +800,7 @@
       "sl": 0.045438457609785717,
       "estado": "EN_CURSO",
       "max_pct": 0.4301075268817178,
-      "actual_pct": 0.21505376344086638
+      "actual_pct": 0.0
     }
   ]
 }
