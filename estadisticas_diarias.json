@@ -16,7 +16,7 @@
       "sl": 0.1915882,
       "estado": "EN_CURSO",
       "max_pct": 0.3587903639159437,
-      "actual_pct": -0.8200922603792878
+      "actual_pct": -0.7688364941055876
     },
     {
       "id": "bingx_1H_WPAY/USDT_COMPRA_1798858888",
@@ -32,7 +32,7 @@
       "sl": 1.045618203714597,
       "estado": "EN_CURSO",
       "max_pct": 2.009115431122692,
-      "actual_pct": -1.0045577155613359
+      "actual_pct": -0.5022788577806575
     },
     {
       "id": "bingx_1H_BTC/USDT_REBOTE_1798880585",
@@ -48,7 +48,7 @@
       "sl": 46105.38118,
       "estado": "EN_CURSO",
       "max_pct": 0.30106182065405185,
-      "actual_pct": -0.030478915129528304
+      "actual_pct": 0.025601436747527184
     },
     {
       "id": "bingx_1H_VTAI/USDT_REBOTE_1798880586",
@@ -112,7 +112,7 @@
       "sl": 0.7044868000000001,
       "estado": "EN_CURSO",
       "max_pct": 0.43211597435182486,
-      "actual_pct": -0.15333147477000136
+      "actual_pct": 0.0
     },
     {
       "id": "bingx_1H_NEO/USDT_REBOTE_1798884034",
@@ -128,7 +128,7 @@
       "sl": 1.216698,
       "estado": "EN_CURSO",
       "max_pct": 0.32284100080710276,
-      "actual_pct": 0.08071025020176673
+      "actual_pct": 0.24213075060531813
     },
     {
       "id": "bingx_1H_DOT/USDT_REBOTE_1798884035",
@@ -144,7 +144,7 @@
       "sl": 0.488054,
       "estado": "EN_CURSO",
       "max_pct": 0.40241448692152954,
-      "actual_pct": 0.20120724346076477
+      "actual_pct": 0.0
     },
     {
       "id": "bingx_1H_LINK/USDT_REBOTE_1798884036",
@@ -160,7 +160,7 @@
       "sl": 6.949614,
       "estado": "EN_CURSO",
       "max_pct": 0.3956478733926872,
-      "actual_pct": -0.028260562385188353
+      "actual_pct": 0.014130281192600451
     }
   ]
 }
