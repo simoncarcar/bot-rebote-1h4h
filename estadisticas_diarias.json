@@ -16,7 +16,7 @@
       "sl": 0.1915882,
       "estado": "EN_CURSO",
       "max_pct": 0.3587903639159437,
-      "actual_pct": -0.7175807278318732
+      "actual_pct": -0.4100461301896439
     },
     {
       "id": "bingx_1H_WPAY/USDT_COMPRA_1798858888",
@@ -32,7 +32,71 @@
       "sl": 1.045618203714597,
       "estado": "EN_CURSO",
       "max_pct": 2.009115431122692,
-      "actual_pct": 0.5022788577806783
+      "actual_pct": -1.0045577155613359
+    },
+    {
+      "id": "bingx_1H_BTC/USDT_REBOTE_1798880585",
+      "fecha": "2027-01-02",
+      "hora": "06:03",
+      "exchange": "bingx",
+      "symbol": "BTC/USDT",
+      "par": "BTC/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 46950.49,
+      "tp": 48361.8217294,
+      "sl": 46105.38118,
+      "estado": "EN_CURSO",
+      "max_pct": 0.20515227849592135,
+      "actual_pct": 0.1215748760023628
+    },
+    {
+      "id": "bingx_1H_VTAI/USDT_REBOTE_1798880586",
+      "fecha": "2027-01-02",
+      "hora": "06:03",
+      "exchange": "bingx",
+      "symbol": "VTAI/USDT",
+      "par": "VTAI/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0035988,
+      "tp": 0.0038571064271058046,
+      "sl": 0.0034441254927510155,
+      "estado": "FALLIDA",
+      "max_pct": 0.03890185617427825,
+      "actual_pct": -4.297946739162627
+    },
+    {
+      "id": "bingx_1H_CALO/USDT_REBOTE_1798880587",
+      "fecha": "2027-01-02",
+      "hora": "06:03",
+      "exchange": "bingx",
+      "symbol": "CALO/USDT",
+      "par": "CALO/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 2.199e-05,
+      "tp": 2.4549285422304066e-05,
+      "sl": 2.0457493759099363e-05,
+      "estado": "FALLIDA",
+      "max_pct": 0.32742155525238126,
+      "actual_pct": -6.969105233745513
+    },
+    {
+      "id": "bingx_1H_OPENEDEN/USDT_REBOTE_1798880595",
+      "fecha": "2027-01-02",
+      "hora": "06:03",
+      "exchange": "bingx",
+      "symbol": "OPENEDEN/USDT",
+      "par": "OPENEDEN/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.0444,
+      "tp": 0.04604383217218402,
+      "sl": 0.04341566935797365,
+      "estado": "FALLIDA",
+      "max_pct": 0.22522522522521604,
+      "actual_pct": -2.2169609054647617
     }
   ]
 }
