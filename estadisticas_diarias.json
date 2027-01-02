@@ -1,5 +1,38 @@
 {
   "fecha_activa": "2027-01-02",
   "ultimo_reporte": "2027-01-01",
-  "operaciones": []
+  "operaciones": [
+    {
+      "id": "bingx_1H_CTM/USDT_REBOTE_1798858883",
+      "fecha": "2027-01-02",
+      "hora": "00:01",
+      "exchange": "bingx",
+      "symbol": "CTM/USDT",
+      "par": "CTM/USDT",
+      "tipo": "REBOTE",
+      "timeframe": "1H",
+      "entrada": 0.1951,
+      "tp": 0.200964706,
+      "sl": 0.1915882,
+      "estado": "EN_CURSO",
+      "max_pct": 0.2562788313685292,
+      "actual_pct": -0.20502306509481483
+    },
+    {
+      "id": "bingx_1H_WPAY/USDT_COMPRA_1798858888",
+      "fecha": "2027-01-02",
+      "hora": "00:01",
+      "exchange": "bingx",
+      "symbol": "WPAY/USDT",
+      "par": "WPAY/USDT",
+      "tipo": "COMPRA",
+      "timeframe": "1H",
+      "entrada": 1.0751,
+      "tp": 1.1193226944281045,
+      "sl": 1.045618203714597,
+      "estado": "EN_CURSO",
+      "max_pct": 0.2976467305367028,
+      "actual_pct": -0.29764673053668217
+    }
+  ]
 }
